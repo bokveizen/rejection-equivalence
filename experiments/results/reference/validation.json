@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "counts": {
+    "summed_audit_seconds": 10408.224797545001,
+    "summed_setup_seconds": 643.7762530390173,
+    "checked_inferences": 14038343,
+    "audits": 2226411,
+    "unknown_answers": 0,
+    "checked_failure_witnesses": 1167275,
+    "checked_fractional_bound_records": 232973
+  },
+  "notion_answers": 22264110,
+  "evidence_note": "Checked integral witnesses, inference paths and exact rational-bound records; Gurobi infeasibility acceptances retain their solver trust basis."
+}

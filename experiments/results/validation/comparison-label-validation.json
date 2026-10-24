@@ -1,0 +1,1085 @@
+{
+  "schema": "comparison-label-validation-v1",
+  "status": "PASS",
+  "rule": "Exact inclusive comparison for resolved integer counts; conservative bounds for unresolved outcomes.",
+  "rows": 847260,
+  "changed_rows": 59,
+  "changed_fields": [
+    "empirical",
+    "mismatch"
+  ],
+  "preserved_fields": [
+    "subelection_id",
+    "parent_dataset",
+    "parent_profile_id",
+    "replicate",
+    "n",
+    "m",
+    "k",
+    "density",
+    "left",
+    "right",
+    "nested",
+    "primary",
+    "epsilon",
+    "samples",
+    "common_failures",
+    "right_failures",
+    "left_failures",
+    "right_only_failures",
+    "left_only_failures",
+    "union_failures",
+    "unresolved_pairs",
+    "capture",
+    "capture_lower",
+    "capture_upper",
+    "reverse_capture",
+    "reverse_capture_lower",
+    "reverse_capture_upper",
+    "disagreement",
+    "disagreement_lower",
+    "disagreement_upper",
+    "denominator_lower",
+    "denominator_upper",
+    "additional_right_mass",
+    "additional_right_lower",
+    "additional_right_upper",
+    "additional_left_mass",
+    "additional_left_lower",
+    "additional_left_upper",
+    "ic_prediction"
+  ],
+  "preserved_fields_sha256": "d2913da5f3f33740d619611e3ad6d7d024aef7dc4848cef5f40f21b3ef146a1f",
+  "input_sha256": "d6f23d24ed261c8293e978126e7ce7f507c9fd154e66c5f946e719956c4cc9e8",
+  "output_sha256": "2e398d86273b2bdbbb8fd82e85557585a6bce87ff5845721de08aa6c8c3e06c4",
+  "input_csv_sha256": "cf57b1d397a5a711fa313551837c8aad43d4d0cc71c310d60bc2b6788bce87f6",
+  "output_csv_sha256": "2f7e6d177c1aa8b9213bfe54d33457fc835ff39d69f65ed70535cb1ce8ad86c6",
+  "classifier_sha256": "19374f35d3876d9e00ef27e406072cd3c1d14ed915e9b48fc59e8ab6a3aaef95",
+  "changes": [
+    {
+      "key": {
+        "subelection_id": "00071_voter-autrement-in-situ/00071-00000003/r02",
+        "k": "10",
+        "left": "ejr+",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "00071_voter-autrement-in-situ/00071-00000003/r02",
+        "k": "10",
+        "left": "fjr+",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "jr",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "pjr+",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "ejr+",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "fjr+",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "pjr",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "ejr",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "fjr",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "fpjr",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2022_Dolina_Lodki/r01",
+        "k": "8",
+        "left": "core",
+        "right": "core+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "jr",
+        "right": "ejr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "jr",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "pjr+",
+        "right": "ejr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "pjr+",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "pjr",
+        "right": "ejr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "ejr",
+        "right": "ejr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "fjr",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "fpjr",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "pjr",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "ejr",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "fjr",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "fpjr",
+        "right": "fjr+",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Lodz_2023_Zlotno/r02",
+        "k": "8",
+        "left": "fjr+",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Ochota/r03",
+        "k": "8",
+        "left": "ejr+",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Ochota/r03",
+        "k": "8",
+        "left": "fjr+",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "jr",
+        "right": "ejr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "jr",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "pjr+",
+        "right": "ejr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "pjr+",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "pjr",
+        "right": "ejr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "ejr",
+        "right": "ejr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "fjr",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "fpjr",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "ejr+",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "pjr",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "ejr",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "fjr",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "fpjr",
+        "right": "fjr+",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2017_Zielony_Ursynow/r02",
+        "k": "8",
+        "left": "fjr+",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "True"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "jr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "pjr+",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "pjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "ejr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "fjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2019_Wawrzyszew/r03",
+        "k": "8",
+        "left": "fpjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "jr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "pjr+",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "pjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "ejr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "fjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2024_Wlochy/r03",
+        "k": "8",
+        "left": "fpjr",
+        "right": "core",
+        "epsilon": "0.1"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "jr",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "pjr+",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "pjr",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "ejr",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "fjr",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    },
+    {
+      "key": {
+        "subelection_id": "pabulib/Poland_Warszawa_2026_Kamionek_Saska_Kepa/r03",
+        "k": "5",
+        "left": "fpjr",
+        "right": "core",
+        "epsilon": "0.05"
+      },
+      "before": {
+        "empirical": "INSUFFICIENT",
+        "mismatch": ""
+      },
+      "after": {
+        "empirical": "AGREEMENT",
+        "mismatch": "False"
+      }
+    }
+  ],
+  "independent_field_check": {
+    "status": "PASS",
+    "changed_rows": 59,
+    "by_epsilon": {
+      "0.1": 37,
+      "0.05": 22
+    },
+    "all_other_fields_identical": true,
+    "preserved_fields_sha256": "d2913da5f3f33740d619611e3ad6d7d024aef7dc4848cef5f40f21b3ef146a1f"
+  },
+  "source_repository_commit": "72f6c5ceb63cd410332b75d3cd4fada0aa720eba",
+  "numerical_validation": {
+    "status": "PASS",
+    "method": "saved-count reproduction with 20000 parent-cluster bootstrap resamples",
+    "summaries": [
+      "summary.json",
+      "density_summary.json",
+      "appendix_summary.json"
+    ],
+    "numerical_values_equal_to_baseline": true,
+    "full_solver_census_rerun": false
+  }
+}

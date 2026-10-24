@@ -1,0 +1,65 @@
+{
+  "thresholds": {
+    "2": {
+      "QB": null,
+      "CB": null,
+      "EB": null,
+      "EF": "all-density agreement"
+    },
+    "5": {
+      "QB": {
+        "value": 0.3848347956945069,
+        "lower": 0.3848347856945069,
+        "upper": 0.3848348056945069
+      },
+      "CB": {
+        "value": 0.7785091524984026,
+        "lower": 0.7785091424984025,
+        "upper": 0.7785091624984026
+      },
+      "EB": {
+        "value": 0.846040535516482,
+        "lower": 0.8460405255164819,
+        "upper": 0.846040545516482
+      },
+      "EF": "all-density agreement"
+    },
+    "8": {
+      "QB": {
+        "value": 0.253085160494829,
+        "lower": 0.253085150494829,
+        "upper": 0.253085170494829
+      },
+      "CB": {
+        "value": 0.7631233521387009,
+        "lower": 0.7631233421387008,
+        "upper": 0.7631233621387009
+      },
+      "EB": {
+        "value": 0.8972097599826886,
+        "lower": 0.8972097499826885,
+        "upper": 0.8972097699826886
+      },
+      "EF": "all-density agreement"
+    },
+    "10": {
+      "QB": {
+        "value": 0.20649861666778008,
+        "lower": 0.20649860666778008,
+        "upper": 0.20649862666778007
+      },
+      "CB": {
+        "value": 0.8459534603588281,
+        "lower": 0.8459534503588281,
+        "upper": 0.8459534703588282
+      },
+      "EB": {
+        "value": 0.9652135996335321,
+        "lower": 0.9652135896335321,
+        "upper": 0.9652136096335322
+      },
+      "EF": "all-density agreement"
+    }
+  },
+  "note": "Numerical root brackets of asymptotic formulas, not finite-n or certified continuum bounds."
+}

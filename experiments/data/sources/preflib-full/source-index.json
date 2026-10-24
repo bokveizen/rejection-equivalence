@@ -1,0 +1,3004 @@
+{
+  "retrieved_on": "2026-10-05",
+  "upstream_commit": "6e2e9dcef5ee624383e3e2031f741728dd64d032",
+  "release_tag": "v1.0",
+  "archives": [
+    {
+      "name": "00026_frenchapproval.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00026_frenchapproval.zip",
+      "sha256": "ec838f35e3ac2831697a89b42e69c2e1c1b9dd9d15d2ebe044c20a7bcd17022d",
+      "asset_id": 607214743,
+      "asset_updated_at": "2026-10-03T05:32:04Z",
+      "members": 14
+    },
+    {
+      "name": "00033_poster.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00033_poster.zip",
+      "sha256": "08223223b7c7fab30f55ed6f17351b3a4099eb2268f3f981478b564ec1c88a3f",
+      "asset_id": 607214916,
+      "asset_updated_at": "2026-10-03T05:32:11Z",
+      "members": 7
+    },
+    {
+      "name": "00059_campsongs.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00059_campsongs.zip",
+      "sha256": "c7c69de98f1185431c6b9f2ffa725a43741c96326d11a772fe6615e740bc8eba",
+      "asset_id": 607215929,
+      "asset_updated_at": "2026-10-03T05:32:54Z",
+      "members": 6
+    },
+    {
+      "name": "00063_ctu.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00063_ctu.zip",
+      "sha256": "c86d166c0bb09e62dcd32bd08c85f7dc4978d1b0cec40f5c6c68bed6e2cbf777",
+      "asset_id": 607216770,
+      "asset_updated_at": "2026-10-03T05:33:34Z",
+      "members": 3
+    },
+    {
+      "name": "00069_polis.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00069_polis.zip",
+      "sha256": "872960e3b86df343f4b95059b943cf6d6b7e0e233d8d94a8ca6d712ed48ead32",
+      "asset_id": 607216894,
+      "asset_updated_at": "2026-10-03T05:33:41Z",
+      "members": 22
+    },
+    {
+      "name": "00071_voter-autrement-in-situ.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00071_voter-autrement-in-situ.zip",
+      "sha256": "b7778f24680e94671cc2ae97c821c57235446cce009701db94a3b9643488f94e",
+      "asset_id": 607216932,
+      "asset_updated_at": "2026-10-03T05:33:43Z",
+      "members": 68
+    },
+    {
+      "name": "00073_voter-autrement-online.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00073_voter-autrement-online.zip",
+      "sha256": "96877d4606cbd9d151ab2e5cc7981cf13b3cab659f20647c8fa39868bc220004",
+      "asset_id": 607216965,
+      "asset_updated_at": "2026-10-03T05:33:45Z",
+      "members": 32
+    },
+    {
+      "name": "00074_votepluriel.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00074_votepluriel.zip",
+      "sha256": "5b6b3577a9bd756e1be9c60ee23cc402e60d08892e03812c1a8b01ec55569487",
+      "asset_id": 607216997,
+      "asset_updated_at": "2026-10-03T05:33:46Z",
+      "members": 5
+    },
+    {
+      "name": "00075_scotus.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00075_scotus.zip",
+      "sha256": "da887a94d0f9fa7739b935df88a2f12a8c0b76ef1bb494e959f41170ba688874",
+      "asset_id": 607217018,
+      "asset_updated_at": "2026-10-03T05:33:47Z",
+      "members": 306
+    },
+    {
+      "name": "00076_policy_approvals.zip",
+      "url": "https://github.com/PrefLib/PrefLib-Data/releases/download/v1.0/00076_policy_approvals.zip",
+      "sha256": "57ca02f189f6ef617c22f419e4b3c0233b7b38286c620b6e32751a084c8ea9a6",
+      "asset_id": 607217054,
+      "asset_updated_at": "2026-10-03T05:33:48Z",
+      "members": 4
+    }
+  ],
+  "metadata": [
+    {
+      "name": "00026-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00026%20-%20frenchapproval/info.txt",
+      "sha256": "591df7278bbffa1719270cf0b45ac0d6483391e07d0b974bbc6242c2f32bcbd8"
+    },
+    {
+      "name": "00026-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00026%20-%20frenchapproval/metadata.csv",
+      "sha256": "ecdbbfaf0c5addd518971fdf3349d86fae4dd66b4116a16872e23bdaa5e251b8"
+    },
+    {
+      "name": "00033-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00033%20-%20poster/info.txt",
+      "sha256": "5baa1d63bb7bf08cb5d74321b0c9eb0a9a337b240ddbcf4e62cce6145fcc7d31"
+    },
+    {
+      "name": "00033-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00033%20-%20poster/metadata.csv",
+      "sha256": "9413f68d28ea00d1823e4b9ac2431c7d2d294e1fa5e246101d21367af895386b"
+    },
+    {
+      "name": "00059-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00059%20-%20campsongs/info.txt",
+      "sha256": "f967b45bcf5c6223b057f316cd12292a341844d35e00ebcb19a9db9dca4bec5d"
+    },
+    {
+      "name": "00059-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00059%20-%20campsongs/metadata.csv",
+      "sha256": "18fecad99f93634b72ef2c753d669780a6ade0e4a526940c61d05e450ff32c9e"
+    },
+    {
+      "name": "00063-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00063%20-%20ctu/info.txt",
+      "sha256": "88dff59695eebc1eb2af5492c0cda6677693b23d9f7f5bc827b3bb41845ec7c0"
+    },
+    {
+      "name": "00063-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00063%20-%20ctu/metadata.csv",
+      "sha256": "2e55d9808e7140e19e85386b057943f09e48da22e42251a472640bfd35b9a2fd"
+    },
+    {
+      "name": "00069-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00069%20-%20polis/info.txt",
+      "sha256": "a37343d188ff10ac3451f62b234413258283479acb4b61bd71596b4718e4a474"
+    },
+    {
+      "name": "00069-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00069%20-%20polis/metadata.csv",
+      "sha256": "35ed744df1cb618580c87af5d7be045c1d0107cb06dbf3115b85fef509609955"
+    },
+    {
+      "name": "00071-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00071%20-%20voter-autrement-in-situ/info.txt",
+      "sha256": "96727d9afd454471a741367d3ef32490ea5204608ee33331ea4aa589f1158662"
+    },
+    {
+      "name": "00071-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00071%20-%20voter-autrement-in-situ/metadata.csv",
+      "sha256": "d5972bf78f5ea6a0512e87c6cc6a53b20eca04e2e49e628eeb462b5bde22dbb4"
+    },
+    {
+      "name": "00073-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00073%20-%20voter-autrement-online/info.txt",
+      "sha256": "bb3e307876f47027892e49d8ec2e2102b9b29df67ae8d7748e99fe37368a7669"
+    },
+    {
+      "name": "00073-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00073%20-%20voter-autrement-online/metadata.csv",
+      "sha256": "ac71c7acd000812e5e96af592ab0ea9570cb115badb2e4c3bbe04d0d6ab0f2f7"
+    },
+    {
+      "name": "00074-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00074%20-%20votepluriel/info.txt",
+      "sha256": "da59e3117f3b50d03eb0a8aab8fe0712a9599654d8f668563d24b378ccc7106c"
+    },
+    {
+      "name": "00074-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00074%20-%20votepluriel/metadata.csv",
+      "sha256": "709fa517ee129803094262f6b251530ef57dc03b3bbf2d559742d1f5df838802"
+    },
+    {
+      "name": "00075-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00075%20-%20scotus/info.txt",
+      "sha256": "408a8d02fda2f4073544c98890b16434c8260b3e7f37e475aa2d02536f031f65"
+    },
+    {
+      "name": "00075-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00075%20-%20scotus/metadata.csv",
+      "sha256": "e222eb69ac52369da9efcf86940e074b70c2c61bcf975c52bc56c8351ad14cb8"
+    },
+    {
+      "name": "00076-info.txt",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00076%20-%20policy_approvals/info.txt",
+      "sha256": "36d58c7692befc5ae6f0cc3072c853f527edf8ae457b6a50a2de92c9e1a978e5"
+    },
+    {
+      "name": "00076-metadata.csv",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/datasets/00076%20-%20policy_approvals/metadata.csv",
+      "sha256": "0d8bca6eede908f154ccd817ad6bca336d35bec3a4bccade82a0cac50bfcd221"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "name": "FORMAT_SPECIFICATION.md",
+      "url": "https://raw.githubusercontent.com/PrefLib/PrefLib-Data/6e2e9dcef5ee624383e3e2031f741728dd64d032/FORMAT_SPECIFICATION.md",
+      "sha256": "f576bf1d262916ae3b7b3dcdca42d8ae37fee411b6e8149f1820e9afd1804143"
+    }
+  ],
+  "completeness": "Each archive exactly matches every file in its pinned upstream dataset directory.",
+  "upstream_members": [
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000001.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000001.cat",
+      "upstream_git_blob_sha1": "104abbd694dcf962fc626272729eb80c42a4ce11"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000001.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000001.toc",
+      "upstream_git_blob_sha1": "42ff72d066834d9b087f0a95325f5da9d00f6136"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000002.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000002.cat",
+      "upstream_git_blob_sha1": "0159d4ccddea0a91439690485863a2aa47788aae"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000002.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000002.toc",
+      "upstream_git_blob_sha1": "ade2619b3b68c995cd4f4d02eb77eacc8d2cdbea"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000003.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000003.cat",
+      "upstream_git_blob_sha1": "097cf7e529a059e66f3e4503164f7d16054641de"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000003.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000003.toc",
+      "upstream_git_blob_sha1": "1133855fd87f27eb781544f4d0022ea15146317c"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000004.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000004.cat",
+      "upstream_git_blob_sha1": "3a033ac583238a944925890d293b20a73dc70305"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000004.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000004.toc",
+      "upstream_git_blob_sha1": "208e5402294cc84cb0f081921538d5d5354716cc"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000005.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000005.cat",
+      "upstream_git_blob_sha1": "cc864cc913d9ca8555e70d59ca8cee66354fd39c"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000005.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000005.toc",
+      "upstream_git_blob_sha1": "418a4640d725f984f12d38651e83305b26ef6452"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000006.cat",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000006.cat",
+      "upstream_git_blob_sha1": "18dd82cd3a6b718d09dd87dbc8b9cef817821706"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "00026-00000006.toc",
+      "upstream_path": "datasets/00026 - frenchapproval/00026-00000006.toc",
+      "upstream_git_blob_sha1": "5f33cd432dbffd9b3d466dff285be68de1685839"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00026 - frenchapproval/info.txt",
+      "upstream_git_blob_sha1": "ff974100162cd952cc265ecf5286559e288add23"
+    },
+    {
+      "archive": "00026_frenchapproval.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00026 - frenchapproval/metadata.csv",
+      "upstream_git_blob_sha1": "7d8c373a60c2ff6d4df774e6f0b533a6fc24fa53"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "00033-00000001.dat",
+      "upstream_path": "datasets/00033 - poster/00033-00000001.dat",
+      "upstream_git_blob_sha1": "576ac39ba1c4e4f4ab973b874f3dbd2d68fd63ae"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "00033-00000002.cat",
+      "upstream_path": "datasets/00033 - poster/00033-00000002.cat",
+      "upstream_git_blob_sha1": "329c7c57364d61d467e48414c7844f05096b9f81"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "00033-00000002.toc",
+      "upstream_path": "datasets/00033 - poster/00033-00000002.toc",
+      "upstream_git_blob_sha1": "194595bbceeec0c787e47748ab5dc8c416af02c5"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "00033-00000003.cat",
+      "upstream_path": "datasets/00033 - poster/00033-00000003.cat",
+      "upstream_git_blob_sha1": "2e14c8e56657b29f850850debc66fe0c70833ed3"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "00033-00000003.toc",
+      "upstream_path": "datasets/00033 - poster/00033-00000003.toc",
+      "upstream_git_blob_sha1": "fc9f352562aafb7741cd20198e05ff10c562f93c"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00033 - poster/info.txt",
+      "upstream_git_blob_sha1": "c1754aae9669745d0980ab1aa27cdea943b2f61d"
+    },
+    {
+      "archive": "00033_poster.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00033 - poster/metadata.csv",
+      "upstream_git_blob_sha1": "0ee90a8dc949ec2a9622716d0597b4171fe11853"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "00059-00000001.cat",
+      "upstream_path": "datasets/00059 - campsongs/00059-00000001.cat",
+      "upstream_git_blob_sha1": "31c2aacd18db80fcb2b7fac35f207fa17f70958c"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "00059-00000002.cat",
+      "upstream_path": "datasets/00059 - campsongs/00059-00000002.cat",
+      "upstream_git_blob_sha1": "8f0ca797c6b627640a715da86cc45027f1ecf8af"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "00059-00000003.cat",
+      "upstream_path": "datasets/00059 - campsongs/00059-00000003.cat",
+      "upstream_git_blob_sha1": "9e8c209557f8371b2ec061310de621882b5b1952"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "00059-00000004.cat",
+      "upstream_path": "datasets/00059 - campsongs/00059-00000004.cat",
+      "upstream_git_blob_sha1": "d1cb4875332913b76e769af5739cfc454dda7b56"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00059 - campsongs/info.txt",
+      "upstream_git_blob_sha1": "9caaf5d7c94509e16d6657ed956ad2c09206bf50"
+    },
+    {
+      "archive": "00059_campsongs.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00059 - campsongs/metadata.csv",
+      "upstream_git_blob_sha1": "96a25e569901fb549ab9619fdb702e3fbf3ec0d6"
+    },
+    {
+      "archive": "00063_ctu.zip",
+      "file": "00063-00000001.cat",
+      "upstream_path": "datasets/00063 - ctu/00063-00000001.cat",
+      "upstream_git_blob_sha1": "4c9347defc2c97e55be7aff880aa89a3c3e94e92"
+    },
+    {
+      "archive": "00063_ctu.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00063 - ctu/info.txt",
+      "upstream_git_blob_sha1": "b597b5d41f38d3cf40ab133691f35ff89c485955"
+    },
+    {
+      "archive": "00063_ctu.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00063 - ctu/metadata.csv",
+      "upstream_git_blob_sha1": "4152eee77955e86c5ce1de17de97725b9a2abd93"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000001.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000001.cat",
+      "upstream_git_blob_sha1": "8c1d785d1442baed2bc4a24c424e5104fb3a1458"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000002.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000002.cat",
+      "upstream_git_blob_sha1": "eb00d6952da619847a10adf0b31fac8fc61a54b8"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000003.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000003.cat",
+      "upstream_git_blob_sha1": "bffad61e19f765d64cea5796f70dc6f064cb6da2"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000004.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000004.cat",
+      "upstream_git_blob_sha1": "75f44c4b6d24a31a3b69cbc7d3da9bbd48e708e0"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000005.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000005.cat",
+      "upstream_git_blob_sha1": "6f643de2f31b48d17a8073259e6b05e1fbc1e3a5"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000006.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000006.cat",
+      "upstream_git_blob_sha1": "a23e8ef6ef42e195212a82addf3d84097684cdd3"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000007.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000007.cat",
+      "upstream_git_blob_sha1": "475d7cb4348689b76951c95925469a0cbc16f448"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000008.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000008.cat",
+      "upstream_git_blob_sha1": "e606cf45c963c4864b4924d8ed2ec382889217bf"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000009.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000009.cat",
+      "upstream_git_blob_sha1": "14a575eaab292f8f63f2af132b0413b53802ea21"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000010.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000010.cat",
+      "upstream_git_blob_sha1": "2ed52ad6826077db9a208b3e2cbcff328c519893"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000011.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000011.cat",
+      "upstream_git_blob_sha1": "0a70793d7a966c4acbf99e7f5f46f54a3e932a31"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000012.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000012.cat",
+      "upstream_git_blob_sha1": "3082e5f75079c605848f3776ed48a38694c20212"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000013.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000013.cat",
+      "upstream_git_blob_sha1": "5bdb7ca1368221bd78bcc07b1edb6eb2c1d7b735"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000014.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000014.cat",
+      "upstream_git_blob_sha1": "2a0de49eb3cf34f54df603a78d4fe806aaa28c61"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000015.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000015.cat",
+      "upstream_git_blob_sha1": "084087be58cd8d7d7e06b557aa580431cb3fbf3f"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000016.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000016.cat",
+      "upstream_git_blob_sha1": "1fb1eae4bd72b6e04cfd59853a88d81c5f51d6fa"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000017.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000017.cat",
+      "upstream_git_blob_sha1": "6a0de3a0e34c11402a9b1f3ea32b54524e5a3a3e"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000018.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000018.cat",
+      "upstream_git_blob_sha1": "43ea9e99ebe5d86bcd1ebc57a51dc1936213fed2"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000019.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000019.cat",
+      "upstream_git_blob_sha1": "f8161bfb107ddd1065c80af9f4c96b20ec973503"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "00069-00000020.cat",
+      "upstream_path": "datasets/00069 - polis/00069-00000020.cat",
+      "upstream_git_blob_sha1": "abf719dead6873b5eb09a9b6b8b8f34e59a6baea"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00069 - polis/info.txt",
+      "upstream_git_blob_sha1": "99f1a55a55e096f16354690e3047da3b50fae82b"
+    },
+    {
+      "archive": "00069_polis.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00069 - polis/metadata.csv",
+      "upstream_git_blob_sha1": "bb2d78f6c509d5203204e025a72e835f2be6dec0"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000001.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000001.cat",
+      "upstream_git_blob_sha1": "5a2d4a9fb49a6959ddca9a44fb801b316f991bf6"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000001.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000001.toc",
+      "upstream_git_blob_sha1": "7fc9c9266d0643efc3fc0ac2c62f5ab3d5e74fdf"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000002.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000002.cat",
+      "upstream_git_blob_sha1": "c07a77395a754fce926ac16609d5e43b552bdd43"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000002.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000002.toc",
+      "upstream_git_blob_sha1": "7dba167bdd7ab4fe834249e3a053b6ecb1f05a6a"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000003.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000003.cat",
+      "upstream_git_blob_sha1": "20b38dbc87f8bc1c1c093c5cc7f1362739c3996c"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000003.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000003.toc",
+      "upstream_git_blob_sha1": "7f15f0031096514525dcd801ba7a2aee3a3cb165"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000004.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000004.cat",
+      "upstream_git_blob_sha1": "ea7b1a790493085ba85d17f66aff2b233db9e3f3"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000004.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000004.toc",
+      "upstream_git_blob_sha1": "13bfbfe8398b26b59ad017b930926182ed6ddad9"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000005.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000005.cat",
+      "upstream_git_blob_sha1": "a8b753dd13b62ab77622c5c78bc8377f0b1fe0a7"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000005.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000005.toc",
+      "upstream_git_blob_sha1": "53e2d18948b738cd21c8b8783d2af9e7f82b7edc"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000006.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000006.cat",
+      "upstream_git_blob_sha1": "efd787dded68b7da4049511af2e480c06fbe3d87"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000006.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000006.toc",
+      "upstream_git_blob_sha1": "57a6b75951452295839ac17dad5f7c478fc8cabe"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000007.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000007.cat",
+      "upstream_git_blob_sha1": "32c5b61bb7fd357ae44edeeb64fc326439bfcfe2"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000007.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000007.toc",
+      "upstream_git_blob_sha1": "2d83d197f20296db8a74f69ba2d0ea83aab029e6"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000008.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000008.cat",
+      "upstream_git_blob_sha1": "bcae5d53d42daf373df66e436042f0a8095e7064"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000008.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000008.toc",
+      "upstream_git_blob_sha1": "f20eb2eaa427f55ab34be38920a882a805a12044"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000009.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000009.cat",
+      "upstream_git_blob_sha1": "78985af956afcb06979da3788c563928e26124a7"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000009.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000009.toc",
+      "upstream_git_blob_sha1": "4f85e30fd63601db937de510513d0448349e553d"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000010.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000010.cat",
+      "upstream_git_blob_sha1": "a26ce778ff988e3e68e38c1f81d4caf99bc87e33"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000010.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000010.toc",
+      "upstream_git_blob_sha1": "9fc02177d77978b65c8e15b5ba0f805c9d73916b"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000011.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000011.cat",
+      "upstream_git_blob_sha1": "c46a6308953691a8908513c231bfcc63f373daa5"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000011.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000011.toc",
+      "upstream_git_blob_sha1": "29d2bcfbc9776c646bb81f7fbf3efebacd6fdb9a"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000012.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000012.cat",
+      "upstream_git_blob_sha1": "f96f6154963c6b21e6a9599d7bb795952176a59e"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000012.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000012.toc",
+      "upstream_git_blob_sha1": "94ecb3666b64c09b47983f4e6df3262f44590c62"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000013.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000013.cat",
+      "upstream_git_blob_sha1": "4d659042864f2bf3b7db7e5f1e4482080ff591bc"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000013.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000013.toc",
+      "upstream_git_blob_sha1": "9506b046e22202893c57efabaf09e6173a7feefc"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000014.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000014.cat",
+      "upstream_git_blob_sha1": "9269e9aba02f1f70825c253e215fa77842be026f"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000014.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000014.toc",
+      "upstream_git_blob_sha1": "d8b636f47dc3b8dc9ca4188fcda780cf973cf7a7"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000015.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000015.cat",
+      "upstream_git_blob_sha1": "9e808856ca888cdd7447d67e767385bd6a7a1ba2"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000015.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000015.toc",
+      "upstream_git_blob_sha1": "78da6f3cfd3596d5ded35a84b6f0a9ba1640360e"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000016.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000016.cat",
+      "upstream_git_blob_sha1": "41a4a81eca72b8d26a33faeffcf2fabdafe9816d"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000016.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000016.toc",
+      "upstream_git_blob_sha1": "e516292bf1a5614cfc4f8fbc20551a4a0d197777"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000017.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000017.cat",
+      "upstream_git_blob_sha1": "ac5d9567cb9d41644517f3f4c863aa231b8d2a26"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000017.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000017.toc",
+      "upstream_git_blob_sha1": "d83c3924aa3d4dd9dbae180168c8a141ea479c51"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000018.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000018.cat",
+      "upstream_git_blob_sha1": "c85e9e849bc7c5a74f6e65b890b74d6e14b67c45"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000018.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000018.toc",
+      "upstream_git_blob_sha1": "0bac56d09f52a62b9fc6da72ea67f0d04ffa12d0"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000019.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000019.cat",
+      "upstream_git_blob_sha1": "c9b728abe90cd32a0384601657cc2b86661b8729"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000019.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000019.toc",
+      "upstream_git_blob_sha1": "2af632e4c5db219d1b1ff6ab33cf1a4948b48ec6"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000020.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000020.cat",
+      "upstream_git_blob_sha1": "dbccde4cd99817bfee6b67fcdf784198ed1efdc7"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000020.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000020.toc",
+      "upstream_git_blob_sha1": "1afab5dd5cf40298abda2028ec21da5f39462464"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000021.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000021.cat",
+      "upstream_git_blob_sha1": "1b403df7508601c721ea49e3546609d6f8a2a5f2"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000021.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000021.toc",
+      "upstream_git_blob_sha1": "a780d64ab4a19cfddcb5d1f70ac21e96fe763578"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000022.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000022.cat",
+      "upstream_git_blob_sha1": "5e52346008168166122c53e1aa6d6f9f83720c92"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000022.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000022.toc",
+      "upstream_git_blob_sha1": "8c3c6d122fa75e93c398efbab027950c0bbfe504"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000023.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000023.cat",
+      "upstream_git_blob_sha1": "06c737ba6961e399fcd9a1da21e498c3105f0b32"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000023.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000023.toc",
+      "upstream_git_blob_sha1": "8ac175c305b753a7d300a5ff5cabfbf4397ec84e"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000024.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000024.cat",
+      "upstream_git_blob_sha1": "3ecfb1a717610997566ffb739ba3db12b8eeafa8"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000024.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000024.toc",
+      "upstream_git_blob_sha1": "9d6b77865947c40843d1ee0f234c2f17c0f85dc0"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000025.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000025.cat",
+      "upstream_git_blob_sha1": "c62405b6d73d1d9278ce4b572bb482d0034bdf79"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000025.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000025.toc",
+      "upstream_git_blob_sha1": "f180a1e82b39136fb523cf47b838a789d59289b0"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000026.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000026.cat",
+      "upstream_git_blob_sha1": "0d9ff050c1e47ec45434c4831dd1668f6746455d"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000026.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000026.toc",
+      "upstream_git_blob_sha1": "f2970a9900f19da8023324d25db2bbef36e59c2b"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000027.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000027.cat",
+      "upstream_git_blob_sha1": "bf6c82645cff5cc4fd1486ea85d70dc088ccf007"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000027.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000027.toc",
+      "upstream_git_blob_sha1": "51218a50e368dff19ba996794a5c30bc5afb81bb"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000028.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000028.cat",
+      "upstream_git_blob_sha1": "804257b2e91e08478361a661b17cb096fedfbc6a"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000028.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000028.toc",
+      "upstream_git_blob_sha1": "f08ab60a2aacd4d9c5090f77c2278e10632fc738"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000029.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000029.cat",
+      "upstream_git_blob_sha1": "edb9d21d098b037a5da7adb43d116419244858b5"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000029.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000029.toc",
+      "upstream_git_blob_sha1": "8bc3910e0e569f125f85583009f056c337d7ff87"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000030.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000030.cat",
+      "upstream_git_blob_sha1": "195780093016687aca558bb32024f40fd9d8f72c"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000030.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000030.toc",
+      "upstream_git_blob_sha1": "121a48eb5bf70573a4def2309e4b2006aadb3d53"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000031.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000031.cat",
+      "upstream_git_blob_sha1": "6b59e8dec32f182e4cbbd84992e46a13e376f33a"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000031.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000031.toc",
+      "upstream_git_blob_sha1": "8d83e487e881b4b6db32e411baa0cc5a8d882cb6"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000032.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000032.cat",
+      "upstream_git_blob_sha1": "1bf59b018f2f74257cbfa3610ce754a93966bc6c"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000032.toc",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000032.toc",
+      "upstream_git_blob_sha1": "4afb05d49a83e5db6c4c445da68e078fbcd58c67"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000033.cat",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000033.cat",
+      "upstream_git_blob_sha1": "58898b231eab9a5430934b8573f00b00f9455d4c"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "00071-00000033.toi",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/00071-00000033.toi",
+      "upstream_git_blob_sha1": "8dc84631627843db38fcb4cc5f2363bdd564148d"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/info.txt",
+      "upstream_git_blob_sha1": "05cd9d73eadabf286d456f5d3c9ad16e9f41fd3d"
+    },
+    {
+      "archive": "00071_voter-autrement-in-situ.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00071 - voter-autrement-in-situ/metadata.csv",
+      "upstream_git_blob_sha1": "d9040b375f9636a30c87c9ed8764e33b6dcc4e20"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000001.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000001.cat",
+      "upstream_git_blob_sha1": "619006ee62ad1b4e148793e454f7fc05083b5529"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000001.toc",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000001.toc",
+      "upstream_git_blob_sha1": "57ec7c21f04ead98559d7502767de774c1981dda"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000002.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000002.cat",
+      "upstream_git_blob_sha1": "b83368491fad46414766e11628163ae0748d8635"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000002.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000002.toi",
+      "upstream_git_blob_sha1": "c9c71c15bdef454eb1cd4b0aa23cca6a316981e4"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000003.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000003.cat",
+      "upstream_git_blob_sha1": "d0f41fbbd9b1b1524298d799e0396cb8c2886d2d"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000003.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000003.toi",
+      "upstream_git_blob_sha1": "d8c334bc84759b8485cc14ab4fddc7de7edf890f"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000004.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000004.cat",
+      "upstream_git_blob_sha1": "c6a28704f3304c8b282713f645226439f6d69911"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000004.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000004.toi",
+      "upstream_git_blob_sha1": "4a3cfa02870cc67880fcc188cdfbd61bd39f1af6"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000005.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000005.cat",
+      "upstream_git_blob_sha1": "3b861d9525c71f8ed9fc9dcfae6da2cc86694bd1"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000005.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000005.toi",
+      "upstream_git_blob_sha1": "16e8ff5cab6822c8dc9360cb29c623b73c28e58d"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000006.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000006.soi",
+      "upstream_git_blob_sha1": "c95cb843aa49351a525fb256ab7c4a9001c56b8b"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000007.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000007.soi",
+      "upstream_git_blob_sha1": "74890efdc8d895756f618e652c1bebb63f3b7390"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000008.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000008.soi",
+      "upstream_git_blob_sha1": "981157563dc7a2bf3d72e764097f8bd097013a0b"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000009.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000009.cat",
+      "upstream_git_blob_sha1": "ea533726bec4e6b83c0e45ce6f77f7c01ca2a82a"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000009.toc",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000009.toc",
+      "upstream_git_blob_sha1": "9338b09b3a96b7a6988d51c34814bd18c92bb57f"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000010.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000010.cat",
+      "upstream_git_blob_sha1": "cf0b710f9354a144252082b24417c4ca5773225a"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000010.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000010.toi",
+      "upstream_git_blob_sha1": "bd3200ce680234d68d699980e51208a0fcf92950"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000011.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000011.cat",
+      "upstream_git_blob_sha1": "afe9eb4fc80ec42338e9ad396ede3bc9674c4a33"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000011.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000011.toi",
+      "upstream_git_blob_sha1": "3558f0ae61560ec8acd84e9f5c854959a050292c"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000012.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000012.cat",
+      "upstream_git_blob_sha1": "31cf14c878bbb87dc4330b5afd3680ef00e88198"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000012.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000012.toi",
+      "upstream_git_blob_sha1": "3f42ab51f4f2c4ad6b95a10a08bb3278dc24b507"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000013.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000013.cat",
+      "upstream_git_blob_sha1": "91fe995082891f43fe73f240d92a6c7cee9e45d3"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000013.toi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000013.toi",
+      "upstream_git_blob_sha1": "2209a54e76b65d01ea50015650e27ed1cd9dd354"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000014.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000014.soi",
+      "upstream_git_blob_sha1": "4784db02b46c45ff926bb448f1c6d4bb6a7acef2"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000015.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000015.soi",
+      "upstream_git_blob_sha1": "904d2981b49348dca999a7723c7c51f031c22d19"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000016.soi",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000016.soi",
+      "upstream_git_blob_sha1": "e327c345b84dc9ab510d110e895f3d904ff8e192"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000017.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000017.cat",
+      "upstream_git_blob_sha1": "79bff6d3563d9e5e66a15d51380da35dc4bcdb3a"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000017.toc",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000017.toc",
+      "upstream_git_blob_sha1": "31d3b6f6e9c5b9b4e1038ada115bd541db4c2518"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000018.cat",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000018.cat",
+      "upstream_git_blob_sha1": "1a15c28f9f172d035ee0303c4248a0699fcc4137"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "00073-00000018.toc",
+      "upstream_path": "datasets/00073 - voter-autrement-online/00073-00000018.toc",
+      "upstream_git_blob_sha1": "4e466cd9860ae4fc8fd2047219ab774487a85336"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00073 - voter-autrement-online/info.txt",
+      "upstream_git_blob_sha1": "e7d2d13d6d7d8e3299d68c6bc676ec4823d89aaa"
+    },
+    {
+      "archive": "00073_voter-autrement-online.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00073 - voter-autrement-online/metadata.csv",
+      "upstream_git_blob_sha1": "6034a68ce8aa370b9c9d409ef23858b19f383d87"
+    },
+    {
+      "archive": "00074_votepluriel.zip",
+      "file": "00074-00000001.cat",
+      "upstream_path": "datasets/00074 - votepluriel/00074-00000001.cat",
+      "upstream_git_blob_sha1": "f29eb59777b88a2d18c0a49f2cda369b46dc43b6"
+    },
+    {
+      "archive": "00074_votepluriel.zip",
+      "file": "00074-00000001.toc",
+      "upstream_path": "datasets/00074 - votepluriel/00074-00000001.toc",
+      "upstream_git_blob_sha1": "532ecad245f179170a60e1fb53b4a89ac71127ee"
+    },
+    {
+      "archive": "00074_votepluriel.zip",
+      "file": "00074-00000002.soi",
+      "upstream_path": "datasets/00074 - votepluriel/00074-00000002.soi",
+      "upstream_git_blob_sha1": "0909b64ce36de63b65dbe46c7a22e731b5217e4f"
+    },
+    {
+      "archive": "00074_votepluriel.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00074 - votepluriel/info.txt",
+      "upstream_git_blob_sha1": "a9cce7077a5bbd38cb53b3096e7467cb952612c4"
+    },
+    {
+      "archive": "00074_votepluriel.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00074 - votepluriel/metadata.csv",
+      "upstream_git_blob_sha1": "d956549cff6dd1b8d40485db48f183a1296378db"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000001.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000001.cat",
+      "upstream_git_blob_sha1": "f7cf59982371c921ec53084b5163c6cac6cb5a22"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000001.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000001.toc",
+      "upstream_git_blob_sha1": "3af991a899d4c7dac7b336df68692abca9365742"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000002.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000002.cat",
+      "upstream_git_blob_sha1": "36ba0712cc7961a16d9ff1ba2942865c94bb86c7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000002.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000002.toc",
+      "upstream_git_blob_sha1": "bb7766054bf6cf7b8fb0962e55d3e0fe67766731"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000003.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000003.cat",
+      "upstream_git_blob_sha1": "34e78b3985c167e4d4f3ff7b1835e560b4f6e7f8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000003.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000003.toc",
+      "upstream_git_blob_sha1": "2ef330fb3724ae59012452d9f9f8272e68758549"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000004.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000004.cat",
+      "upstream_git_blob_sha1": "23709792f3050e59f673c423a5ae1f6c3a947171"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000004.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000004.toc",
+      "upstream_git_blob_sha1": "5368f2c5dce8c2533490a6ce1c4c929e71070298"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000005.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000005.cat",
+      "upstream_git_blob_sha1": "41787a0c4acf7e1bd595ae83de24020c88936270"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000005.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000005.toc",
+      "upstream_git_blob_sha1": "a2071f50f133f8fc9bb81b517b7f140e5580892c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000006.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000006.cat",
+      "upstream_git_blob_sha1": "d62f1bf457e06ec70315177879e1ee54083b1729"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000006.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000006.toc",
+      "upstream_git_blob_sha1": "b69ed6665d6ce486536a976429db319d10d2766c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000007.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000007.cat",
+      "upstream_git_blob_sha1": "78a1441923b9837e0e4978b79c21c5be49952d20"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000007.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000007.toc",
+      "upstream_git_blob_sha1": "6050fbffdf89cac0e4898e56735e38571ef280ba"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000008.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000008.cat",
+      "upstream_git_blob_sha1": "5166e991be366ea225959bd398d6f4e3503beb4e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000008.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000008.toc",
+      "upstream_git_blob_sha1": "55fc3773f83129563c533267eca80c79cd26bbbd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000009.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000009.cat",
+      "upstream_git_blob_sha1": "6f04ed5c6d7ca96cd9efdaa2e54f866d020be7ef"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000009.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000009.toc",
+      "upstream_git_blob_sha1": "a9575352c03cffa6ec50d69e798673623aa7a3b4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000010.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000010.cat",
+      "upstream_git_blob_sha1": "a1a9149d83887cbd1aa995126523cf098c02c066"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000010.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000010.toc",
+      "upstream_git_blob_sha1": "777fa8a3f621e9de104a39c92c34d031f62d784e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000011.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000011.cat",
+      "upstream_git_blob_sha1": "95bd6da1e9a1af9423107f556be538889a3b2e73"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000011.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000011.toc",
+      "upstream_git_blob_sha1": "2a548a0df634413d28b96990cf593066f923e491"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000012.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000012.cat",
+      "upstream_git_blob_sha1": "1e6a32a4c2886b85bec09c78b8f624036130e0ab"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000012.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000012.toc",
+      "upstream_git_blob_sha1": "a8f39a07fd7c383164d0c32aee5f630896ca095f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000013.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000013.cat",
+      "upstream_git_blob_sha1": "1a046e0a1dc43320d4b1853f7ceb4ab9103341c4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000013.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000013.toc",
+      "upstream_git_blob_sha1": "d6be6f14457297cf97d814be26bc838260f419d8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000014.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000014.cat",
+      "upstream_git_blob_sha1": "0a4833eab5655b5208ceaa23315c0864ff2e494a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000014.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000014.toc",
+      "upstream_git_blob_sha1": "58fcc01ab47a13acfba7833b1388f754c93d7b99"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000015.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000015.cat",
+      "upstream_git_blob_sha1": "02303acfe3e6fd7feae4f7a6eba297698452bd10"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000015.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000015.toc",
+      "upstream_git_blob_sha1": "3d9102854ea9685b9f5af49655b8135407be6d06"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000016.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000016.cat",
+      "upstream_git_blob_sha1": "2a13aa7bbee58fced0b23ec9445bdf9e7c999f0f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000016.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000016.toc",
+      "upstream_git_blob_sha1": "acd379983d27f30e380e7024c05b910eb46cf836"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000017.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000017.cat",
+      "upstream_git_blob_sha1": "db820e0d14fa080de4268b0bb0df38d2140cc363"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000017.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000017.toc",
+      "upstream_git_blob_sha1": "ddf53e3016b65b01efa1a52d6b8c00ea4af22a81"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000018.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000018.cat",
+      "upstream_git_blob_sha1": "ec9ec128995cb8828e5a53d3abd95d0700fc5065"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000018.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000018.toc",
+      "upstream_git_blob_sha1": "01a977d8612c7e7822a787984a9e030d4e688cf1"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000019.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000019.cat",
+      "upstream_git_blob_sha1": "280e4b9441b38b3785bdde820c1c5f85f876d14f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000019.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000019.toc",
+      "upstream_git_blob_sha1": "b568199f5f92d74fcef6f5ff31e041b52303f0bc"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000020.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000020.cat",
+      "upstream_git_blob_sha1": "3aa67c79eaed314720d0243a00b3e2d1837c3c66"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000020.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000020.toc",
+      "upstream_git_blob_sha1": "7b6678f598d1ba69b56a17eba556173dddd4963d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000021.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000021.cat",
+      "upstream_git_blob_sha1": "63ff7ce3b21548e1efc3e504955b1dd353f19b66"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000021.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000021.toc",
+      "upstream_git_blob_sha1": "2b5742123e4e47666ebceea72e94ada20589171b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000022.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000022.cat",
+      "upstream_git_blob_sha1": "e5c954b67753128918b34721540badc1abb39f10"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000022.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000022.toc",
+      "upstream_git_blob_sha1": "d12f3a024ad9f677d0d2c5fb44c5db8769ecbb70"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000023.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000023.cat",
+      "upstream_git_blob_sha1": "677a0a197a891b77c218ebc4c23cae130c6473e5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000023.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000023.toc",
+      "upstream_git_blob_sha1": "1437de40d2b0f85675d97b3da09aeb960c844d63"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000024.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000024.cat",
+      "upstream_git_blob_sha1": "2d0b509fb47984f586dcc7515e4944f945fd0c2a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000024.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000024.toc",
+      "upstream_git_blob_sha1": "81f727eda21fc61a0921fc6da3e20494f5694c83"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000025.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000025.cat",
+      "upstream_git_blob_sha1": "95e93a31c918bee689e047749cf189df712cf31e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000025.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000025.toc",
+      "upstream_git_blob_sha1": "bed8e4b7a7066bc98a8001da9ca398531dcaadc9"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000026.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000026.cat",
+      "upstream_git_blob_sha1": "a765c955a6662394cdaa787e5ec0851b84eea302"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000026.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000026.toc",
+      "upstream_git_blob_sha1": "0b6a4a8d400ea21528353c2717ec0694e85e92cb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000027.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000027.cat",
+      "upstream_git_blob_sha1": "ea14bee340e40247df5f7470751863215959ab9a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000027.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000027.toc",
+      "upstream_git_blob_sha1": "a25edbc68231c34a78e9aec78dbbc93031c0744c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000028.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000028.cat",
+      "upstream_git_blob_sha1": "f9b864dd1b73e987a65b860e80166a85d507e124"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000028.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000028.toc",
+      "upstream_git_blob_sha1": "8e23b56355ec12abf8b1d28c1646c6a6ab71c4cd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000029.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000029.cat",
+      "upstream_git_blob_sha1": "b1ca41c798c95b3d6d2d73c37e99c3003b4312fb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000029.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000029.toc",
+      "upstream_git_blob_sha1": "7ef497676cabd7345fcd1847481a4f1c9105a5af"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000030.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000030.cat",
+      "upstream_git_blob_sha1": "7569152c036b9c1519cc612a63ba3c4ccb9f301d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000030.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000030.toc",
+      "upstream_git_blob_sha1": "1cf54f25211b8399a9b66503e1ebfb28622381de"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000031.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000031.cat",
+      "upstream_git_blob_sha1": "653fedaf53a986759fd2fe1305dd2ebeb9c74fb7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000031.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000031.toc",
+      "upstream_git_blob_sha1": "8fc384578b298797905add221c2a5c64abe70898"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000032.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000032.cat",
+      "upstream_git_blob_sha1": "2fa81df6d29ec80f9876cd1a00bfb9cc3313e771"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000032.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000032.toc",
+      "upstream_git_blob_sha1": "7224b7c8dca33e0f73be9bfcb6427944b090b6b6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000033.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000033.cat",
+      "upstream_git_blob_sha1": "1fae0ffd90cb8b9f983d792e967387f0ce79b1d3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000033.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000033.toc",
+      "upstream_git_blob_sha1": "a3bf4ffee2e206de3cae087c66acc817da804bd6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000034.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000034.cat",
+      "upstream_git_blob_sha1": "adf3b7c0e3af62f35147a5d3045c0f49bc234e8a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000034.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000034.toc",
+      "upstream_git_blob_sha1": "9e39ef67b59848afa5d60c8e0f5337190fdc8c89"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000035.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000035.cat",
+      "upstream_git_blob_sha1": "7a339577a673b6d63e00f5535b6477c6f6b61ed8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000035.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000035.toc",
+      "upstream_git_blob_sha1": "e7f6b206bca6ecbeced1ff806a68cd254d579f5c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000036.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000036.cat",
+      "upstream_git_blob_sha1": "8a4e0f8d8bd6eda6662d417641f0e811df2769f5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000036.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000036.toc",
+      "upstream_git_blob_sha1": "699b56c079afe50131cfc92b8a8352120bd45fdb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000037.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000037.cat",
+      "upstream_git_blob_sha1": "e50922a0475e74cf532bc625f0c4d216624905cb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000037.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000037.toc",
+      "upstream_git_blob_sha1": "8cd0616dba5bfe63ea389c08fc513839ded1e2f7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000038.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000038.cat",
+      "upstream_git_blob_sha1": "e39edf5208f081140b384f79c65d552599621efd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000038.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000038.toc",
+      "upstream_git_blob_sha1": "74b6f240cdc5cd4d072a74bc061b4cc91e15ab25"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000039.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000039.cat",
+      "upstream_git_blob_sha1": "6b741ec2f6b4c0c1b66ba7c7fa59b41fc6b71f22"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000039.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000039.toc",
+      "upstream_git_blob_sha1": "885e687e86e049394d22e365b29ce0c95c384abd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000040.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000040.cat",
+      "upstream_git_blob_sha1": "d6241343d415693946e859a28dc6df1d7dc139a4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000040.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000040.toc",
+      "upstream_git_blob_sha1": "f18541fb3f378a544fd3840336e565c6c833cf98"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000041.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000041.cat",
+      "upstream_git_blob_sha1": "862d4f2ae753929026fdd0a8107ca11e4348c0bd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000041.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000041.toc",
+      "upstream_git_blob_sha1": "025819618f86185d00a47bab231f60eb019946eb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000042.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000042.cat",
+      "upstream_git_blob_sha1": "b59131d760254efd29806de9481870318392c272"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000042.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000042.toc",
+      "upstream_git_blob_sha1": "a624d1140f73f4df6f809324d86fd73779206aef"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000043.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000043.cat",
+      "upstream_git_blob_sha1": "8f147156380a8dbd3c7833e0af1136a6e226c220"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000043.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000043.toc",
+      "upstream_git_blob_sha1": "4223f4693342c78660a07365b50d5335d8d9ec0f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000044.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000044.cat",
+      "upstream_git_blob_sha1": "aa3ba93af822e1918c62b283f59720254e8a4b0c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000044.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000044.toc",
+      "upstream_git_blob_sha1": "4db13849bd983e7601e92ecccefd06b66a39ec05"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000045.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000045.cat",
+      "upstream_git_blob_sha1": "b30a98baa6e14babd7e9bf7d59cb856121ade428"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000045.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000045.toc",
+      "upstream_git_blob_sha1": "03a1aeae70042e1e1fff9ec03fc47117a6ffbbda"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000046.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000046.cat",
+      "upstream_git_blob_sha1": "ab888a3b4b55e61ea70b3c5df2cc68d680652b6b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000046.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000046.toc",
+      "upstream_git_blob_sha1": "b032e73d3f5d113abdbab816a4285a994b1e33c7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000047.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000047.cat",
+      "upstream_git_blob_sha1": "896f1d6f036959b48d09cea5ebd106278e19f78b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000047.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000047.toc",
+      "upstream_git_blob_sha1": "1d9166c6370972e7e771b7f03f0813524b8db043"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000048.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000048.cat",
+      "upstream_git_blob_sha1": "23995f014b3107ea2c09b1c5fd99503bbf207553"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000048.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000048.toc",
+      "upstream_git_blob_sha1": "62b1cd9577a8615ee6e1d34739fc9418f31de3bf"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000049.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000049.cat",
+      "upstream_git_blob_sha1": "69d14d7f9b53bdf63a6f29823eaea09ac39406ea"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000049.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000049.toc",
+      "upstream_git_blob_sha1": "f62424ab72294c9222a6752527a9c4ab0e0c5d96"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000050.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000050.cat",
+      "upstream_git_blob_sha1": "42505ebd29a071c8b467ae136a9dcc088177db8c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000050.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000050.toc",
+      "upstream_git_blob_sha1": "a52fe4e3ba42822f1cd9c94bb010624d7abee905"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000051.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000051.cat",
+      "upstream_git_blob_sha1": "4367af20fe38b98258621589cb81fd0228768e03"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000051.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000051.toc",
+      "upstream_git_blob_sha1": "27496252e152437d721d66282b8abaea3fdbba31"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000052.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000052.cat",
+      "upstream_git_blob_sha1": "68bdf23e77096230c4d6c2d912c97ccc1abaf0d8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000052.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000052.toc",
+      "upstream_git_blob_sha1": "59c654167918d5dc2548a0c5b178cbd85a4309e4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000053.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000053.cat",
+      "upstream_git_blob_sha1": "afe3a989cd43c5512342a26db65233ce1ae6be28"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000053.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000053.toc",
+      "upstream_git_blob_sha1": "1f4a894da343a621410a562eeb5387278605ce47"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000054.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000054.cat",
+      "upstream_git_blob_sha1": "aa27ea96f17de8778035b8eb15356c835e60ff6a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000054.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000054.toc",
+      "upstream_git_blob_sha1": "213fe6b35a48bda35859dcf699dc15c2d5ef0e26"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000055.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000055.cat",
+      "upstream_git_blob_sha1": "b95e0da26e2544abb68862ffe5c415184b4ff13c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000055.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000055.toc",
+      "upstream_git_blob_sha1": "40739cd786f52a796966cf0c782961b956cb5938"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000056.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000056.cat",
+      "upstream_git_blob_sha1": "772efc4e71c485aead5f3596f654ac96f83465ae"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000056.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000056.toc",
+      "upstream_git_blob_sha1": "0108735f7faa69710154ed2c8b958a26595acaf7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000057.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000057.cat",
+      "upstream_git_blob_sha1": "b69620107f3c06a53e64e6a9fc20a62bb574b6ec"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000057.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000057.toc",
+      "upstream_git_blob_sha1": "1b15f473793cfe32e7a4a1a4d250f72a12e4f2c4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000058.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000058.cat",
+      "upstream_git_blob_sha1": "0daefa4d4ce60ff573a91ac5d90752be887773eb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000058.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000058.toc",
+      "upstream_git_blob_sha1": "63c2b816835809fa7dd52d89dfcba6cad09bb421"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000059.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000059.cat",
+      "upstream_git_blob_sha1": "32a268d0fdbfab23b19cffb5d4b4d1fa7c713c1c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000059.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000059.toc",
+      "upstream_git_blob_sha1": "6557ac3567713f862bd91f066397d4639f599d09"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000060.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000060.cat",
+      "upstream_git_blob_sha1": "319fc4551d2030812a289bc79d6ba4c36bc62f36"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000060.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000060.toc",
+      "upstream_git_blob_sha1": "bb41b9f7db4732227e6a4c6f562e0fd82bd1c288"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000061.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000061.cat",
+      "upstream_git_blob_sha1": "afcf034bad0957f30f66bd149722552ae0715116"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000061.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000061.toc",
+      "upstream_git_blob_sha1": "2e5e04d68dfcb4e8297f64b36b760a69f676d9e6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000062.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000062.cat",
+      "upstream_git_blob_sha1": "89f7de7515abcc6ff7011bffc74ba3ece45cc302"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000062.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000062.toc",
+      "upstream_git_blob_sha1": "9e5e5c9c23c64068a90da9ae25894bb9e17d6856"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000063.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000063.cat",
+      "upstream_git_blob_sha1": "e8d9471002021c290051f732f1e493fb3163c73e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000063.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000063.toc",
+      "upstream_git_blob_sha1": "537bc78a8989617234e215a72ce9dcc5fce9d7a0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000064.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000064.cat",
+      "upstream_git_blob_sha1": "69abf08053296064c7b54307e3884668ea536def"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000064.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000064.toc",
+      "upstream_git_blob_sha1": "dde672498021c0257377bb11726398e3e92b5f26"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000065.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000065.cat",
+      "upstream_git_blob_sha1": "73d9df9bb625add5cd88ce0dad9bc59a58cb1932"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000065.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000065.toc",
+      "upstream_git_blob_sha1": "5b1a1f3f5b8e2ce99e83079f7d927e7c6149e263"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000066.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000066.cat",
+      "upstream_git_blob_sha1": "83b4ed6e1df2e2ca3f49524aa8780e32ee5a7871"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000066.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000066.toc",
+      "upstream_git_blob_sha1": "8caf5b7c0b5f58b343585f97af221634166d655d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000067.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000067.cat",
+      "upstream_git_blob_sha1": "f7aafe1167a9b3dce6ebb787908917ff2274263b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000067.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000067.toc",
+      "upstream_git_blob_sha1": "250fe7198406d2ab3f841f780f10556f6681f317"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000068.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000068.cat",
+      "upstream_git_blob_sha1": "fff1e229d8ad3c82e0a607b30a2116b82aaf9f76"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000068.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000068.toc",
+      "upstream_git_blob_sha1": "9b657c212b161516b8dac762fa8ea56d5ae2bcce"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000069.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000069.cat",
+      "upstream_git_blob_sha1": "4539e7bc255ba0cc00ee94f604314adf2e9bdf54"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000069.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000069.toc",
+      "upstream_git_blob_sha1": "c1d5b527459eda6b379020020d3dfdf88ea46594"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000070.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000070.cat",
+      "upstream_git_blob_sha1": "26106c1af12dc05dd415fc23d46472cf4028653b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000070.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000070.toc",
+      "upstream_git_blob_sha1": "002bf5d0bb1263878f8f97955b352efaf8e51308"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000071.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000071.cat",
+      "upstream_git_blob_sha1": "618f4ab168b6b46481ada4e913245cf57d7d91bd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000071.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000071.toc",
+      "upstream_git_blob_sha1": "067f50f90b4abd637fc1e9a9b5bc1fabc586b8bd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000072.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000072.cat",
+      "upstream_git_blob_sha1": "539e494a5006124dd30bbb25ee344005e9fdfac4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000072.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000072.toc",
+      "upstream_git_blob_sha1": "9408a268cc3a6b5e63873436f31b04e83fda6b8d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000073.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000073.cat",
+      "upstream_git_blob_sha1": "63653937f793c08a63eed9758fdd66bd5c65065a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000073.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000073.toc",
+      "upstream_git_blob_sha1": "b2d7f9f3022835fcb6b81f5449a2a311d021e687"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000074.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000074.cat",
+      "upstream_git_blob_sha1": "18567dff64662b3a9389e5fea1f2faf8e846e63a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000074.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000074.toc",
+      "upstream_git_blob_sha1": "837ee1104c2d7316322274b0c81e4d5baa316b0e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000075.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000075.cat",
+      "upstream_git_blob_sha1": "e6803c3267aa7fa6711a1b54280bdc9d780a4ac6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000075.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000075.toc",
+      "upstream_git_blob_sha1": "823531d065f048eb56c914d9f1429bd1334fe791"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000076.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000076.cat",
+      "upstream_git_blob_sha1": "fc84f22ee1875cea9002bb13127451cf596c12e7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000076.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000076.toc",
+      "upstream_git_blob_sha1": "8635bacc991ec0836f31de0ad19d442b392d7cec"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000077.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000077.cat",
+      "upstream_git_blob_sha1": "bf90eb7b649f086527d7040f619fca0dbf86d66d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000077.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000077.toc",
+      "upstream_git_blob_sha1": "270d32179fc7cc10bc5a09bc553bf480eda29802"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000078.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000078.cat",
+      "upstream_git_blob_sha1": "496fc1049f0578a32d83dd2338552a254ee9f749"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000078.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000078.toc",
+      "upstream_git_blob_sha1": "0ef83bca3fb38fc80f33ab8c3594c14271a5550c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000079.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000079.cat",
+      "upstream_git_blob_sha1": "1a52552f735b3ba09b0f17a349ef544ddecc3044"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000079.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000079.toc",
+      "upstream_git_blob_sha1": "a1df96b3a32654b0241591b28b297ed40d2b4cb3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000080.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000080.cat",
+      "upstream_git_blob_sha1": "668c15dbdb7511aa04383228903ad838205f9211"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000080.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000080.toc",
+      "upstream_git_blob_sha1": "60e3933343065cd42b27500712cbc71ff134e6d7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000081.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000081.cat",
+      "upstream_git_blob_sha1": "d885abad5b5c7e7570153c38497361fc9f67cf2d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000081.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000081.toc",
+      "upstream_git_blob_sha1": "224bb4a19984edf6b26ced5987a6a79a7ef4e2ed"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000082.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000082.cat",
+      "upstream_git_blob_sha1": "ffb043bec0aa7d4fc22a19eecaae40c8fab76e93"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000082.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000082.toc",
+      "upstream_git_blob_sha1": "4b9a12c140612edf3e1d10e8dcdf1e1fda36389f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000083.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000083.cat",
+      "upstream_git_blob_sha1": "0b19a17fe9acdf7bb43cf15fabe6ec988c746d73"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000083.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000083.toc",
+      "upstream_git_blob_sha1": "c2589b8403e367201af8161e0ea26c6f30f653f5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000084.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000084.cat",
+      "upstream_git_blob_sha1": "c18eb9d90469fb889c3ee5e33d56517619f7e2ec"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000084.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000084.toc",
+      "upstream_git_blob_sha1": "ac7e98f0ab3981b992be985724cdef27818ddce3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000085.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000085.cat",
+      "upstream_git_blob_sha1": "2fa1ae590c5af5059dedc85193b8f5c36a601899"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000085.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000085.toc",
+      "upstream_git_blob_sha1": "8aff9a25f1a155c30e260a86216b4552803a5543"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000086.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000086.cat",
+      "upstream_git_blob_sha1": "db5b0a2e6d884ac525a0272d297e599167a69da9"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000086.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000086.toc",
+      "upstream_git_blob_sha1": "9c0dd59296e328230221e68d9bdb52dca9a067f8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000087.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000087.cat",
+      "upstream_git_blob_sha1": "abea4f49181691f53a12ab7b54f6edada4becfc6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000087.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000087.toc",
+      "upstream_git_blob_sha1": "a99cfd7424462051a91a7d531d7f8adb1732a0fb"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000088.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000088.cat",
+      "upstream_git_blob_sha1": "3beaa672887641ec44720babc55de6b7e0155f4c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000088.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000088.toc",
+      "upstream_git_blob_sha1": "cb2b10ec77dba02979e456b1362055ad4cb4e246"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000089.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000089.cat",
+      "upstream_git_blob_sha1": "7c088ed908487e4459ae342abc8a97fcc02e8298"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000089.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000089.toc",
+      "upstream_git_blob_sha1": "de260e2535e8b8dd6af2219d94403541fac279ed"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000090.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000090.cat",
+      "upstream_git_blob_sha1": "c1f69b02964bbe72c2845900e9bedaa8caa28f34"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000090.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000090.toc",
+      "upstream_git_blob_sha1": "c5977c17523829e248675530809dafafe5ec7597"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000091.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000091.cat",
+      "upstream_git_blob_sha1": "51c601156d7b412c976ac3ec03f3b0cf6a2f20b9"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000091.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000091.toc",
+      "upstream_git_blob_sha1": "0c711ea1fe0c9128cadf1bfa049ba4224be6d8e6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000092.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000092.cat",
+      "upstream_git_blob_sha1": "06a0e542b61c3623a28d0d90fd641c04c82aeb0b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000092.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000092.toc",
+      "upstream_git_blob_sha1": "0bcf502e03fb73e5be54ec06aaba9efabb64d352"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000093.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000093.cat",
+      "upstream_git_blob_sha1": "bb5bd309e1812f3d69d180ab1c08b77741107a3d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000093.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000093.toc",
+      "upstream_git_blob_sha1": "fa4389cbc31cbfc7c9fb51aa47d3a23bd5f78d19"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000094.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000094.cat",
+      "upstream_git_blob_sha1": "663c8bb691b69cd280491ee6a075e3b34ab8f9b0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000094.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000094.toc",
+      "upstream_git_blob_sha1": "d6ef57dd166a24b5b82eb5963a375806db3ab612"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000095.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000095.cat",
+      "upstream_git_blob_sha1": "9c7176541b84e8dbf8f69030b0087ecbbad3243a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000095.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000095.toc",
+      "upstream_git_blob_sha1": "609ed7cc8c12a0c6b5afb18ef38371605a0eae30"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000096.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000096.cat",
+      "upstream_git_blob_sha1": "26bcfc3bf776f7bbf09706dbb1d8871b7a7e842a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000096.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000096.toc",
+      "upstream_git_blob_sha1": "f32cf1ffa1519eca2a5ce3f94daea56eed92950a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000097.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000097.cat",
+      "upstream_git_blob_sha1": "2a7a207f689a2ff28958630d908d29c7b63b6747"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000097.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000097.toc",
+      "upstream_git_blob_sha1": "4b891a58b496de51e4facefe2f3f277ff22ce47d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000098.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000098.cat",
+      "upstream_git_blob_sha1": "2d10615592b90c90fbaae25f1bbf91a569d1ee13"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000098.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000098.toc",
+      "upstream_git_blob_sha1": "d86f5516e537105a3beafe841a8050c1befdb2d0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000099.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000099.cat",
+      "upstream_git_blob_sha1": "80cb0c76fac572b48c36fe38ac36cd7b1425442a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000099.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000099.toc",
+      "upstream_git_blob_sha1": "75676d8f8471a5235a531b8ba7339593b3e585e1"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000100.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000100.cat",
+      "upstream_git_blob_sha1": "260619a79c0fd89035280711cf65c775802d7668"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000100.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000100.toc",
+      "upstream_git_blob_sha1": "b97d44335dc2909a1114a339e4564c52846b3556"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000101.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000101.cat",
+      "upstream_git_blob_sha1": "f785a52a128d0ba8d06f4c2a077d9a2b4b9c8d3d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000101.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000101.toc",
+      "upstream_git_blob_sha1": "ecfcd520089d5018e72751e7178a2688961370d6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000102.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000102.cat",
+      "upstream_git_blob_sha1": "13ac8f22dbf0b765fb6a66f1e821168946c1670d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000102.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000102.toc",
+      "upstream_git_blob_sha1": "63cc224b2ba30aea184578bae25fbea7828524cd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000103.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000103.cat",
+      "upstream_git_blob_sha1": "09737019ac048766c5ad850c2dd75733c35db9f3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000103.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000103.toc",
+      "upstream_git_blob_sha1": "4751a6a7f70b499a8ca24ee94d1125970cd28ea5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000104.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000104.cat",
+      "upstream_git_blob_sha1": "552d7086723745c87691391b56506637cbecb29b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000104.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000104.toc",
+      "upstream_git_blob_sha1": "ee22d40b98b91a69bf588f048938295ecb010926"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000105.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000105.cat",
+      "upstream_git_blob_sha1": "a1d16d4d4a6a3e3f24a6b8f4fb9c2cb9decae717"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000105.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000105.toc",
+      "upstream_git_blob_sha1": "4450e581a3b34050362e2aea077999d241060c37"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000106.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000106.cat",
+      "upstream_git_blob_sha1": "173eb367c684103d67123bbb0b2e9055e12d947b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000106.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000106.toc",
+      "upstream_git_blob_sha1": "0d662595fd0d419b497d2f9114c53499e6aa145e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000107.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000107.cat",
+      "upstream_git_blob_sha1": "ef433277e211c995580226ea06feacd2f1aa35ef"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000107.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000107.toc",
+      "upstream_git_blob_sha1": "504976f475703eb25c608eca0508083618b64009"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000108.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000108.cat",
+      "upstream_git_blob_sha1": "62fdaef21331e3807d4eac970ff7d63f76636c29"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000108.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000108.toc",
+      "upstream_git_blob_sha1": "4bd8b9416ed98f0ed6e1b47720e235afbf8a165b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000109.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000109.cat",
+      "upstream_git_blob_sha1": "0fced8c7258755d0ac5edbca7b3b5acf2df5fcca"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000109.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000109.toc",
+      "upstream_git_blob_sha1": "c63a5811909e2d344676dbb20892cf2f522b3bc3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000110.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000110.cat",
+      "upstream_git_blob_sha1": "737ab2c95e9a8868f648d4f42ada9e929ea9f9b2"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000110.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000110.toc",
+      "upstream_git_blob_sha1": "04b76bb4da34e2b20971b026b313cba4cd7382ad"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000111.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000111.cat",
+      "upstream_git_blob_sha1": "ab8e46a7a9b49560c5100d238881cb38768af5dd"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000111.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000111.toc",
+      "upstream_git_blob_sha1": "26e0e33638da8f7dee9fa1186dc88213acc7f501"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000112.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000112.cat",
+      "upstream_git_blob_sha1": "1cdf5cd610e7b4f6908d59f0b384bef499513c21"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000112.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000112.toc",
+      "upstream_git_blob_sha1": "d3e0b3404970264f41269cab942547820923cca0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000113.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000113.cat",
+      "upstream_git_blob_sha1": "e0c0551f1d85e74a0705e2c2b91e5f5e70b1fd88"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000113.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000113.toc",
+      "upstream_git_blob_sha1": "64bd1c924fe4f4816ee0d9e65224f6511bbf3e67"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000114.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000114.cat",
+      "upstream_git_blob_sha1": "4e7eb5eaf42efb4656cfb9a5d263c0b89a42b564"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000114.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000114.toc",
+      "upstream_git_blob_sha1": "3d1bc6d906231f43d63a993b7817ef3f95bcdd23"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000115.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000115.cat",
+      "upstream_git_blob_sha1": "a41db5c4bb6c726fbd4f866ef1cba9f62129cfa0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000115.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000115.toc",
+      "upstream_git_blob_sha1": "2a8019754c710ed00af5a44479f3793696ceb1f3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000116.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000116.cat",
+      "upstream_git_blob_sha1": "c32e004186c70da56c267e70d1b1ee51fb0cbb8f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000116.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000116.toc",
+      "upstream_git_blob_sha1": "adbb60a101bd231830ba7ba7660d260b66d15937"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000117.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000117.cat",
+      "upstream_git_blob_sha1": "ebde12a99d6e0b3a8ccf70c9509fb72989e87b1b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000117.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000117.toc",
+      "upstream_git_blob_sha1": "d485670889eb193a9e0da8c8c5692c57bed0cb9d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000118.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000118.cat",
+      "upstream_git_blob_sha1": "de90d61a095ebb6a4e97af91bb024e11840259d1"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000118.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000118.toc",
+      "upstream_git_blob_sha1": "f0448b42ffa177b763d1d73f62c42f8cc1dc25aa"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000119.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000119.cat",
+      "upstream_git_blob_sha1": "dcdbdbcc6bb69dc21af9a5a44ed4b2d7549ae313"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000119.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000119.toc",
+      "upstream_git_blob_sha1": "f03ac0021b59579fcb379188a103030b57d0dd88"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000120.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000120.cat",
+      "upstream_git_blob_sha1": "7d418223db1bfe32813ba6fbf58923573338a037"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000120.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000120.toc",
+      "upstream_git_blob_sha1": "7356b2349b0c328c7811892ff5de426c98f1e012"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000121.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000121.cat",
+      "upstream_git_blob_sha1": "cbdff4219c01e393578853b9acef2071a611601a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000121.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000121.toc",
+      "upstream_git_blob_sha1": "f04c9f0dacfa6baec7dd4bf7558845b46dd510e0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000122.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000122.cat",
+      "upstream_git_blob_sha1": "4ab201bfb40ffd86b15bb498e99569bafb0e2be7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000122.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000122.toc",
+      "upstream_git_blob_sha1": "6cc662b21bd93198f6bb0ea1244223660f524555"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000123.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000123.cat",
+      "upstream_git_blob_sha1": "bd5c85ab252e08279648111f5d041a413249f16c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000123.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000123.toc",
+      "upstream_git_blob_sha1": "0af42c0dd95ca56487d36fe8c8af4ec1e944fd0a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000124.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000124.cat",
+      "upstream_git_blob_sha1": "a21727c9eacd70bfde57b676b0edf5536a272a8d"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000124.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000124.toc",
+      "upstream_git_blob_sha1": "3e880b0e24e57f207426950c81e142b2c1f50368"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000125.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000125.cat",
+      "upstream_git_blob_sha1": "2321165bf7000a7b8f636308ea38593484cea015"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000125.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000125.toc",
+      "upstream_git_blob_sha1": "239e6581afd555bc8f2c7f5654985a7c4d321069"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000126.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000126.cat",
+      "upstream_git_blob_sha1": "a217d1b763d46cf443aad95d4a0d7df91d3832e8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000126.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000126.toc",
+      "upstream_git_blob_sha1": "aed3ca111d8f0a83f9c283beb8de1b0ae60f2ba5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000127.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000127.cat",
+      "upstream_git_blob_sha1": "c32087dd04664ec154b83f9747b2e8d47d16a125"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000127.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000127.toc",
+      "upstream_git_blob_sha1": "99c281b10faeaa2a0fdfe0bb90edc4e3e1b7e85e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000128.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000128.cat",
+      "upstream_git_blob_sha1": "69f3c2384e678ffcd9135adde4101f3d67bd8487"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000128.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000128.toc",
+      "upstream_git_blob_sha1": "267d62634c218957b1d5378deff6d99696332f68"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000129.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000129.cat",
+      "upstream_git_blob_sha1": "b2aea56936d6e1202b19701312aea9c323f0a1e4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000129.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000129.toc",
+      "upstream_git_blob_sha1": "7342bd9355d2e71bb84cbf07f7a373839ae67a46"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000130.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000130.cat",
+      "upstream_git_blob_sha1": "fd347feddc642a01a64c82fa278be3ebbcd077e0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000130.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000130.toc",
+      "upstream_git_blob_sha1": "c988909268911cbd76bd47ca7452b489f073d94e"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000131.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000131.cat",
+      "upstream_git_blob_sha1": "1549baf640463dd2884a2d06cc6373ba6d58805b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000131.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000131.toc",
+      "upstream_git_blob_sha1": "187f04436fa5b3694f1db5e8263b2918b00b2ae5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000132.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000132.cat",
+      "upstream_git_blob_sha1": "b25438b9261cf64d0de69b57a36f25f91f418012"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000132.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000132.toc",
+      "upstream_git_blob_sha1": "8247ce9d81f5f5c81a798433d3056ab83c6ebc07"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000133.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000133.cat",
+      "upstream_git_blob_sha1": "d8bcd0671048db2ccfd5d29a2832ddca66912d5b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000133.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000133.toc",
+      "upstream_git_blob_sha1": "ce7f96f52402c6970fd2b5bff5d82fb19f6cbaf7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000134.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000134.cat",
+      "upstream_git_blob_sha1": "35343d9ef03a337d7d64d77f0531508871e560a4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000134.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000134.toc",
+      "upstream_git_blob_sha1": "3d3ecde5b12172ac5c1af1e21364bddee56ebd18"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000135.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000135.cat",
+      "upstream_git_blob_sha1": "4d1756c618d9c352388f22d89621d0ae37384fd5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000135.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000135.toc",
+      "upstream_git_blob_sha1": "d79b5320c70d0248563c85d9231ebd401ecd52d1"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000136.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000136.cat",
+      "upstream_git_blob_sha1": "fcfa2a908bb9206e45a3b2c68e38e9cce9dac9c6"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000136.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000136.toc",
+      "upstream_git_blob_sha1": "9bec1d2fab92bdddfcf1b0e75e023725297829b3"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000137.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000137.cat",
+      "upstream_git_blob_sha1": "852d8a556d7257403c2bd8140ecbee7d5e57a3a4"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000137.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000137.toc",
+      "upstream_git_blob_sha1": "825adc90ebc0094c133dad79672f405671353c92"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000138.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000138.cat",
+      "upstream_git_blob_sha1": "58872a4007667b93b6f4f4bfa07a3b2c7459fe7c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000138.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000138.toc",
+      "upstream_git_blob_sha1": "fd4437044802eb48d771a124acf18efe1fba83ff"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000139.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000139.cat",
+      "upstream_git_blob_sha1": "05784599df75b82bde0c7dcf8cc448faf688cc76"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000139.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000139.toc",
+      "upstream_git_blob_sha1": "4bc385da06a57e735e36ef43d4216e37faebb806"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000140.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000140.cat",
+      "upstream_git_blob_sha1": "d6c63fe7daa7e1c82f268229fe3ccf4d559e7229"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000140.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000140.toc",
+      "upstream_git_blob_sha1": "d8b35df2799e2d94099605cb2da9f3cd6709af12"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000141.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000141.cat",
+      "upstream_git_blob_sha1": "e8033feecae902dba444dad6263853c02767ed33"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000141.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000141.toc",
+      "upstream_git_blob_sha1": "07ab4266b9a39bf79045e08ebacf3cbe6b3545c0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000142.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000142.cat",
+      "upstream_git_blob_sha1": "fae8c97c4ccf09ef25ec974d0d6ffd54a90c560c"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000142.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000142.toc",
+      "upstream_git_blob_sha1": "10a26ae58687a7479e779fd22707de41a5e5bb28"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000143.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000143.cat",
+      "upstream_git_blob_sha1": "6fd8bd813f76bc85e88bef2a1059d1443d24ace8"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000143.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000143.toc",
+      "upstream_git_blob_sha1": "8a0b7f7d0367e8fc75af0e6ebf022e069100738a"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000144.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000144.cat",
+      "upstream_git_blob_sha1": "64004eee93385de3fef499a37d0490a8eb36c01b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000144.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000144.toc",
+      "upstream_git_blob_sha1": "dc53e6e9ab2cd25b68f542f080b2d6cedd90a53f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000145.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000145.cat",
+      "upstream_git_blob_sha1": "d92477776ade0915fdd9127a23b85c0ac8c248af"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000145.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000145.toc",
+      "upstream_git_blob_sha1": "160ab951d78f1105b99e9fa166e7538b7ecf5bd5"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000146.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000146.cat",
+      "upstream_git_blob_sha1": "6ef71d9d4f0decbbe013b2ee4139a2ac9d60bc39"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000146.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000146.toc",
+      "upstream_git_blob_sha1": "0d12dfbc68090f68316a5db58c0fa1aeb09e7f67"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000147.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000147.cat",
+      "upstream_git_blob_sha1": "d204bea80a2b19b9003fd74c761441d00e171546"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000147.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000147.toc",
+      "upstream_git_blob_sha1": "c36243a738a70b4a5df4ec0ec0be056272d153a0"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000148.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000148.cat",
+      "upstream_git_blob_sha1": "f05d1e25fc0eca51a42ff1fb32202c241da29ec7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000148.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000148.toc",
+      "upstream_git_blob_sha1": "0e0e446d676fe39ee223e53289dd282d63a62bed"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000149.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000149.cat",
+      "upstream_git_blob_sha1": "0ade8fd108d8144b7dabe045ee8e417d4449c44b"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000149.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000149.toc",
+      "upstream_git_blob_sha1": "3192e4a844a9dcfc0aab2434106b31e649c49daf"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000150.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000150.cat",
+      "upstream_git_blob_sha1": "bb4db1c0738ce1d559633965cb95f9c8e71329cf"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000150.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000150.toc",
+      "upstream_git_blob_sha1": "91a5536946ad472a5f1621e0425d9b53bc3d87cc"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000151.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000151.cat",
+      "upstream_git_blob_sha1": "64d61a23ec655eaf419aae2253ec5b1f961ce384"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000151.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000151.toc",
+      "upstream_git_blob_sha1": "ebab91563ba2c2d66c3568c766368032ccdb4da7"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000152.cat",
+      "upstream_path": "datasets/00075 - scotus/00075-00000152.cat",
+      "upstream_git_blob_sha1": "6b5861ba81d9cbc61ba5c789ac0e747736661c55"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "00075-00000152.toc",
+      "upstream_path": "datasets/00075 - scotus/00075-00000152.toc",
+      "upstream_git_blob_sha1": "89f9657baf4e362bf0ab4f16269d2443040b373f"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00075 - scotus/info.txt",
+      "upstream_git_blob_sha1": "866af0eb7fddc4c1dd7ceebe64439db85b7002fa"
+    },
+    {
+      "archive": "00075_scotus.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00075 - scotus/metadata.csv",
+      "upstream_git_blob_sha1": "6ebe2a330037dcfbb3d4992c24f001bfad930414"
+    },
+    {
+      "archive": "00076_policy_approvals.zip",
+      "file": "00076-00000001.cat",
+      "upstream_path": "datasets/00076 - policy_approvals/00076-00000001.cat",
+      "upstream_git_blob_sha1": "7ffc2cc446d8efdc80ec456da5b6222cdb72f66a"
+    },
+    {
+      "archive": "00076_policy_approvals.zip",
+      "file": "00076-00000002.cat",
+      "upstream_path": "datasets/00076 - policy_approvals/00076-00000002.cat",
+      "upstream_git_blob_sha1": "05a5d02bde05c023c3a49e24051886fedccc869d"
+    },
+    {
+      "archive": "00076_policy_approvals.zip",
+      "file": "info.txt",
+      "upstream_path": "datasets/00076 - policy_approvals/info.txt",
+      "upstream_git_blob_sha1": "8ed872b52b0b3ce275cf1b86b10391ab9db06ffa"
+    },
+    {
+      "archive": "00076_policy_approvals.zip",
+      "file": "metadata.csv",
+      "upstream_path": "datasets/00076 - policy_approvals/metadata.csv",
+      "upstream_git_blob_sha1": "2fd20f6ec7ae1e7ab8fc2daaffe1f9e478575d5e"
+    }
+  ]
+}

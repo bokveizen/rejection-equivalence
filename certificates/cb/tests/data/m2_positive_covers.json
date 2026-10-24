@@ -1,0 +1,197 @@
+{
+  "scaled_d1": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "scaled_d2": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d1": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d2": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d3": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d4": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d5": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d6": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d7": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d8": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d9": {
+    "children": [
+      {
+        "leaf": true
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d10": {
+    "children": [
+      {
+        "children": [
+          {
+            "leaf": true
+          },
+          {
+            "leaf": true
+          }
+        ]
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d11": {
+    "children": [
+      {
+        "children": [
+          {
+            "leaf": true
+          },
+          {
+            "leaf": true
+          }
+        ]
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d12": {
+    "children": [
+      {
+        "children": [
+          {
+            "leaf": true
+          },
+          {
+            "leaf": true
+          }
+        ]
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d13": {
+    "children": [
+      {
+        "children": [
+          {
+            "leaf": true
+          },
+          {
+            "leaf": true
+          }
+        ]
+      },
+      {
+        "leaf": true
+      }
+    ]
+  },
+  "R2_d14": {
+    "children": [
+      {
+        "children": [
+          {
+            "leaf": true
+          },
+          {
+            "leaf": true
+          }
+        ]
+      },
+      {
+        "leaf": true
+      }
+    ]
+  }
+}

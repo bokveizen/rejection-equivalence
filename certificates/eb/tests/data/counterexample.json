@@ -1,0 +1,22 @@
+{
+  "claim_refuted": "I_t(p)>J(p) for every density and every 2<=t<=k-2",
+  "k": 32,
+  "t": 30,
+  "M": 32,
+  "p": [
+    963,
+    1000
+  ],
+  "gap_enclosure_scaled": [
+    -99268875408399724134853508695535786412,
+    -99268875408399724134853508695535784021,
+    340282366920938463463374607431768211456
+  ],
+  "full_gap_enclosure_scaled": [
+    -543391467487733583020729486005929410389,
+    -543391467487733583020729486005929403556,
+    340282366920938463463374607431768211456
+  ],
+  "conclusion": "I_t-J < -29/100 and p is above the full-size root",
+  "proof_arithmetic": "integer directed intervals"
+}

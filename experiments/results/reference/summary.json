@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE",
+  "audits": 2226411,
+  "notion_answers": 22264110,
+  "unknown_answers": 0,
+  "summed_audit_seconds": 10408.224797545001,
+  "summed_setup_seconds": 643.7762530390173,
+  "finishing_stage_wall_seconds": 5244.903040839359
+}

@@ -1,0 +1,316 @@
+{
+  "source_sha256": "2f7e6d177c1aa8b9213bfe54d33457fc835ff39d69f65ed70535cb1ce8ad86c6",
+  "full_catalog_profiles": 1569,
+  "agreement_convention": "share <= 0.05; separation > 0.05",
+  "groups": "Separate interpolated one-third and two-thirds quantiles of informative profiles for each comparison-k setting; low <= first; middle <= second; ties retained together",
+  "rank_convention": "Average ranks for ties; AUROC credits density ties by one half",
+  "scope": "Equal-profile descriptive summaries, separately by notion and k; no new elections or verifier jobs",
+  "results": [
+    {
+      "stronger": "core+",
+      "weaker": "jr",
+      "k": 5,
+      "informative": 1397,
+      "spearman": 0.4421954940239939,
+      "auroc": 0.741793340225396,
+      "positive": 1274,
+      "negative": 123,
+      "density_cutoffs": [
+        0.17083333333333334,
+        0.24
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 467,
+          "mean_additional_share": 0.5906762495255423,
+          "separation_count": 386
+        },
+        {
+          "group": "middle",
+          "informative": 467,
+          "mean_additional_share": 0.7352922167221061,
+          "separation_count": 436
+        },
+        {
+          "group": "high",
+          "informative": 463,
+          "mean_additional_share": 0.8952934430037645,
+          "separation_count": 452
+        }
+      ]
+    },
+    {
+      "stronger": "core+",
+      "weaker": "jr",
+      "k": 8,
+      "informative": 1528,
+      "spearman": 0.46128117080970216,
+      "auroc": 0.7464139377955501,
+      "positive": 1421,
+      "negative": 107,
+      "density_cutoffs": [
+        0.16125,
+        0.23291666666666666
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 512,
+          "mean_additional_share": 0.6296886024983087,
+          "separation_count": 439
+        },
+        {
+          "group": "middle",
+          "informative": 508,
+          "mean_additional_share": 0.7903402562222618,
+          "separation_count": 488
+        },
+        {
+          "group": "high",
+          "informative": 508,
+          "mean_additional_share": 0.8965689223485909,
+          "separation_count": 494
+        }
+      ]
+    },
+    {
+      "stronger": "core+",
+      "weaker": "jr",
+      "k": 10,
+      "informative": 1540,
+      "spearman": 0.41315793410193624,
+      "auroc": 0.7659732657150012,
+      "positive": 1452,
+      "negative": 88,
+      "density_cutoffs": [
+        0.16041666666666668,
+        0.23291666666666666
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 516,
+          "mean_additional_share": 0.6782974526058506,
+          "separation_count": 456
+        },
+        {
+          "group": "middle",
+          "informative": 516,
+          "mean_additional_share": 0.8225064441448634,
+          "separation_count": 498
+        },
+        {
+          "group": "high",
+          "informative": 508,
+          "mean_additional_share": 0.9112718227164696,
+          "separation_count": 498
+        }
+      ]
+    },
+    {
+      "stronger": "fjr+",
+      "weaker": "jr",
+      "k": 5,
+      "informative": 1103,
+      "spearman": 0.5403178963627367,
+      "auroc": 0.8126457626457626,
+      "positive": 333,
+      "negative": 770,
+      "density_cutoffs": [
+        0.16541666666666666,
+        0.22527777777777774
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 369,
+          "mean_additional_share": 0.012424504948264116,
+          "separation_count": 14
+        },
+        {
+          "group": "middle",
+          "informative": 366,
+          "mean_additional_share": 0.0757897534690276,
+          "separation_count": 103
+        },
+        {
+          "group": "high",
+          "informative": 368,
+          "mean_additional_share": 0.36691479136568894,
+          "separation_count": 216
+        }
+      ]
+    },
+    {
+      "stronger": "fjr+",
+      "weaker": "jr",
+      "k": 8,
+      "informative": 1202,
+      "spearman": 0.48822533911437,
+      "auroc": 0.7247388110329321,
+      "positive": 593,
+      "negative": 609,
+      "density_cutoffs": [
+        0.15625,
+        0.2144444444444444
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 402,
+          "mean_additional_share": 0.09516641235328181,
+          "separation_count": 90
+        },
+        {
+          "group": "middle",
+          "informative": 399,
+          "mean_additional_share": 0.37194990153266966,
+          "separation_count": 241
+        },
+        {
+          "group": "high",
+          "informative": 401,
+          "mean_additional_share": 0.5723478648971053,
+          "separation_count": 262
+        }
+      ]
+    },
+    {
+      "stronger": "fjr+",
+      "weaker": "jr",
+      "k": 10,
+      "informative": 1094,
+      "spearman": 0.42341408074151454,
+      "auroc": 0.686106097071801,
+      "positive": 554,
+      "negative": 540,
+      "density_cutoffs": [
+        0.15555555555555556,
+        0.21458333333333332
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 365,
+          "mean_additional_share": 0.1821053345565854,
+          "separation_count": 102
+        },
+        {
+          "group": "middle",
+          "informative": 365,
+          "mean_additional_share": 0.46646782760597644,
+          "separation_count": 222
+        },
+        {
+          "group": "high",
+          "informative": 364,
+          "mean_additional_share": 0.5987930921137816,
+          "separation_count": 230
+        }
+      ]
+    },
+    {
+      "stronger": "core",
+      "weaker": "jr",
+      "k": 5,
+      "informative": 1096,
+      "spearman": 0.39986984228393296,
+      "auroc": 0.8181123840698309,
+      "positive": 156,
+      "negative": 940,
+      "density_cutoffs": [
+        0.16541666666666666,
+        0.22416666666666665
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 369,
+          "mean_additional_share": 0.00836417989385885,
+          "separation_count": 10
+        },
+        {
+          "group": "middle",
+          "informative": 363,
+          "mean_additional_share": 0.016996000303772858,
+          "separation_count": 25
+        },
+        {
+          "group": "high",
+          "informative": 364,
+          "mean_additional_share": 0.14955144383539368,
+          "separation_count": 121
+        }
+      ]
+    },
+    {
+      "stronger": "core",
+      "weaker": "jr",
+      "k": 8,
+      "informative": 1108,
+      "spearman": 0.38665012707901,
+      "auroc": 0.7514067011347613,
+      "positive": 265,
+      "negative": 843,
+      "density_cutoffs": [
+        0.15083333333333335,
+        0.205
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 373,
+          "mean_additional_share": 0.020256970084407768,
+          "separation_count": 15
+        },
+        {
+          "group": "middle",
+          "informative": 366,
+          "mean_additional_share": 0.09212688821113131,
+          "separation_count": 97
+        },
+        {
+          "group": "high",
+          "informative": 369,
+          "mean_additional_share": 0.2876704903892206,
+          "separation_count": 153
+        }
+      ]
+    },
+    {
+      "stronger": "core",
+      "weaker": "jr",
+      "k": 10,
+      "informative": 873,
+      "spearman": 0.2614302055067388,
+      "auroc": 0.6981119984225574,
+      "positive": 138,
+      "negative": 735,
+      "density_cutoffs": [
+        0.14277777777777775,
+        0.195
+      ],
+      "density_groups": [
+        {
+          "group": "low",
+          "informative": 291,
+          "mean_additional_share": 0.016586792359988237,
+          "separation_count": 6
+        },
+        {
+          "group": "middle",
+          "informative": 292,
+          "mean_additional_share": 0.13242778684034676,
+          "separation_count": 61
+        },
+        {
+          "group": "high",
+          "informative": 290,
+          "mean_additional_share": 0.2181017985845572,
+          "separation_count": 71
+        }
+      ]
+    }
+  ]
+}

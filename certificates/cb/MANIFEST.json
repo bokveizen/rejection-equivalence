@@ -1,0 +1,37 @@
+{
+  "certificate_ids": [
+    "C/B-1",
+    "C/B-2",
+    "C/B-3"
+  ],
+  "comparison": "cb",
+  "files": {
+    "README.md": "9a0f55520ff8ad964faf5f845957173968e034cdcb732cd0299de03d9c4e9d29",
+    "code/exact_interval.py": "a9f673aaf10a9f98d9fcf1d04440b631549681c5091aba56fc16a8a5e39fb80f",
+    "code/generate_all.py": "d6c59ace830b8c9959b89b92a7711a9cffab42798617a93ddaff86c51f4b6496",
+    "code/generate_compact.py": "02e2d0430a90013d459b00a916622917d901e33b97022fb6083f2a1fc9011fe7",
+    "code/generate_high.py": "c593b8a28c5937df2e0f7fc5f90ecfeadb2017730c4ac8e0e1057f4e1f4e8107",
+    "code/generate_lower.py": "948ae60691d2e0b51e479abda45f507d8f85d101dc366015e9573d720cd422e9",
+    "code/generate_small.py": "3fa41d0ee19c8bc2c6b9235c52176f80246b3d3341fc711854775af44a914270",
+    "code/rational_exact.py": "d62fa99fa6ecbabea93c874410e170d8d30b360c2ef2f9b3f661c8c557238262",
+    "code/regenerate_m2.py": "490fa089d9ae79af7b8b8d54ddd72b62bdcb628f3f3aac12183c6727ba1e1878",
+    "code/verify_all.py": "d1a7727364c445b56f9e570f886a8b7f7b934c467b7af35147f32eb63b46cb83",
+    "code/verify_auxiliary.py": "017660a31ef8ca91fc08521cda96787df9ab03ba39db96b8af1b5149458907ab",
+    "code/verify_bounds.py": "4f293750f167666a803b38f8a2c3f26036eb7dc0a64dfc657bcbba4a116ad48d",
+    "code/verify_high.py": "3cdb8b7f1658be782d22d578e06d62ff7d683c1a97f27d65ae87bcfa43e79738",
+    "code/verify_small.py": "0387930e49ddd111aa98398973c09d2b03e00c4158d306757fa938f22ffa0151",
+    "data/cb_1.json": "ded2ed03fc3243228ff8f7730bfef29b42f99e4268d9fd8a7b515e3b7fe26d6e",
+    "data/cb_2.json": "492b753db9291d469c6e3af00c76133c28f8a2ae803135a3ce8317c779c1bb3b",
+    "data/cb_3.json": "4c9f1d22c7e87019cb6131eaebf4b4e2c48b54581eadd0690b5a0c8f954d55c1",
+    "tests/data/compact.json": "d8ac0cfb206e7c3688bf82a2e59b644ff5d843d89d459f1df16e2bbd7f13596d",
+    "tests/data/m2_positive_covers.json": "90b0b63e0b38aa58e5a0e7d88aeeb5b56be49c89e5708df6bf1e7f74d026b0b6",
+    "tests/support/verify_core_support.py": "d5ae61afa86c357ca82547e6c834e0f3579fe4af558a04d351d1d974091c77fa",
+    "tests/test_rejections.py": "7432fe24a65bf40d337aaea0cd7893eaa4f4bd08c4e0edf608f6985ee82d270c",
+    "verify.py": "53140cb19d9153fde3e406d81d708154ab0e6ef687c5e49907611311d4923c62"
+  },
+  "schema": "certificate-inputs-v1",
+  "source_commits": {
+    "manuscript": "6fa8dd7c4930d3b895f28dd9845a2585f7c085b5",
+    "repository": "1db5d6f728a5b7bc253c6620aa8b05011f489ac0"
+  }
+}

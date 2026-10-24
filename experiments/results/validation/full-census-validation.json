@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "scope": "full paper real-subelection census with the ten-axiom verifier",
+  "config": {
+    "n": 200,
+    "m": 12,
+    "replicates": 3,
+    "sampling_seed": 20261008,
+    "ks": [
+      2,
+      5,
+      8,
+      10
+    ],
+    "lp_backend": "highs",
+    "mip_backend": "gurobi",
+    "time_limit": 60,
+    "retry_time_limit": 120,
+    "workers": 32,
+    "gurobi_threads": 1,
+    "tolerances": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261013,
+    "hierarchy": true
+  },
+  "profiles": 1569,
+  "parents": 523,
+  "profile_k_cells": 6276,
+  "committees": 2226411,
+  "notion_decisions": 22264110,
+  "unknown_answers": 0,
+  "retried_committees": 0,
+  "comparison": {
+    "status": "PASS",
+    "complete": true,
+    "expected_cells": 6276,
+    "completed_cells": 6276,
+    "matched_cells": 6276,
+    "committees_checked": 2226411,
+    "rate_rows_checked": 62760,
+    "pair_rows_checked": 282420,
+    "unknown_answers": 0,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "scope": "all ten per-axiom counts and all 45 pair outcome counts"
+  },
+  "csv_outputs": {
+    "rates.csv": {
+      "sha256": "8bff4438ab52213c404f8e77912eb7895aa4d62af50bd9e51875adc66c0401a2",
+      "byte_identical_to_reference": true
+    },
+    "comparisons.csv": {
+      "sha256": "cf57b1d397a5a711fa313551837c8aad43d4d0cc71c310d60bc2b6788bce87f6",
+      "byte_identical_to_reference": true
+    },
+    "cells.csv": {
+      "sha256": "264e31f01ee5c747d4a3eb1180c7fd588615b14a0a5b4d31296f17f5dd8f65b6",
+      "byte_identical_to_reference": true
+    }
+  },
+  "paper_reproduction": {
+    "status": "PASS",
+    "numerical_summaries_matched": [
+      "summary.json",
+      "density_summary.json",
+      "appendix_summary.json"
+    ],
+    "mode": "new-census"
+  },
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 20261013
+  },
+  "verifier_source_sha256": {
+    "api.py": "39a4d34609208ccb7aa40313e741bd72d8f5b75d30699bef4b487078757d4912",
+    "_joint.py": "803072cc85360d02196fb8334eccb5c164786ea49e649fff07fdc1c1f504e86a",
+    "__init__.py": "aadf4cb1d6b6885c19e0ba134d4d836ca34f9007fcb3e83ac06efffbe4ff0ef8",
+    "__main__.py": "3c82483a895ec731a7ace273df25d6419e9e08a0fd8762cb01aa3eaad43c1d81",
+    "_audit.py": "1634f570053e9b5227dc9ae21becf64c87e7efc8661d01633e068fe53771fd39",
+    "_gurobi.py": "35cb471c1b57027ebf38fe80d60092b24cb6aa2d450d3e47a5fe0f5f53149287",
+    "parallel.py": "ff25b50bfe4434c678cb6c8fc68b9afb8a58389ae24261ed2a3152d41b747bd0",
+    "_fractional.py": "c7c04bfea66ce02f45359064f3cd624428467a2b26801bca1f7fae2a7682f251",
+    "_integral.py": "0a24428c097ac0d3001514f6ee21b311a4344abccd7b6e3163a08dd08047b1a0",
+    "cli.py": "d3f2bf76bfe372c8e3ead95f96933e30b204a6751aaa5a06d514e69c66271695",
+    "_pjrplus.py": "933c13f167ad171d0b711bd3bec95b795e11f3141effd29c9f7a2ba05a2584f4"
+  },
+  "input_catalog_sha256": "d20393356cb7f20d858ff03be9b6a37581b263b0579146e076175f9b7c7335ff",
+  "environment": {
+    "python": "3.11.11",
+    "numpy": "2.2.2",
+    "scipy": "1.16.1",
+    "networkx": "3.4.2",
+    "gurobipy": "13.0.3",
+    "sympy": "1.13.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "tests": {
+    "passed": 20
+  },
+  "verification_basis": "Integer counts/mincuts, checked integer witnesses, rational LP bounds, and logical hierarchy propagation; ordinary MILP PASS trusts Gurobi infeasibility."
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "n": 200,
+  "m": 12,
+  "replicates_per_parent": 3,
+  "seed": 20261008,
+  "parent_count": 523,
+  "subelection_count": 1569,
+  "parent_catalog_sha256": "a1ca5c2bee1a9185255a4dd101f6e1d46705975d2f2d323731f626e72aafe1c8",
+  "generator_sha256": "a66ffe674968332536e9c27d18729f81282ae87770b4daa7653cc1e1725dfb47",
+  "python": "3.11.11",
+  "numpy": "2.2.2",
+  "sampling": "Independent uniform voter-instance and candidate subsets without replacement; sorted original indices; independent replicate draws may overlap.",
+  "seed_derivation": "SHA256 of JSON [dataset,profile_id,n,m,replicate], 8 little-endian uint32 words after master seed; SeedSequence.spawn(2) for voter and candidate PCG64 streams.",
+  "preserve": "All sampled rows and columns, including empty ballots, duplicate voter instances, and zero-support candidates. No density targeting.",
+  "statistical_unit": "Parent profile; repeated subelections are not independent real-world elections.",
+  "committee_policy": "No committees drawn and no representation notions evaluated."
+}

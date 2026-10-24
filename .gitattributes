@@ -1,0 +1,5 @@
+# Preserve certificate payloads, code, and manifest bytes across checkout platforms.
+certificates/** -text
+experiments/results/** -text
+experiments/data/sources/** -text
+*.csv whitespace=cr-at-eol

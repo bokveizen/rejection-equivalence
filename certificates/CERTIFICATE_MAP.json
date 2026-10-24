@@ -1,0 +1,256 @@
+{
+  "schema": "certificate-family-registry-v1",
+  "families": [
+    {
+      "id": "C/B-1",
+      "machine_stem": "cb_1",
+      "comparison": "cb",
+      "former_id": "C2 / Cert-C/B-1",
+      "statement_labels": [
+        "cc:lower"
+      ],
+      "domain": "3<=k<=255; density cells [1/256,1/2]; sparse/elementary exclusions complete the stated domain",
+      "data": "cb/data/cb_1.json",
+      "payload_part": "",
+      "checker": "cb/code/verify_bounds.py:verify_lower",
+      "analytical_joins": "lem:cb-low-density-comparison covers the sparse prefix; lem:cb-two-outsider-partial-gaps handles size two and M=2; min(t,M) saturates.",
+      "independent_scope": "all required stored arithmetic/coverage; inspect supplied support separately",
+      "expected_counts": {
+        "k_range": [
+          3,
+          255
+        ],
+        "leaves": 9712,
+        "simple_binomial_sparse_empty": [
+          3478,
+          5614,
+          226,
+          394
+        ]
+      }
+    },
+    {
+      "id": "C/B-2",
+      "machine_stem": "cb_2",
+      "comparison": "cb",
+      "former_id": "C3 / Cert-C/B-2",
+      "statement_labels": [
+        "cc:high"
+      ],
+      "domain": "48<=k<=255; k/2<t<k; [1/2,p_full^Core]; smaller sizes/prefix analytical",
+      "data": "cb/data/cb_2.json",
+      "payload_part": "",
+      "checker": "cb/code/verify_high.py:verify_high",
+      "analytical_joins": "lem:cb-high-small-size-gaps and lem:cb-full-root-upper-bound cover small sizes; C/B-1 covers p<=1/2; root upper endpoints include the moving root.",
+      "independent_scope": "all stored comparisons; moving-root brackets and endpoint coverage",
+      "expected_counts": {
+        "brackets": 959,
+        "k_range": [
+          48,
+          255
+        ],
+        "pairs": 30888,
+        "positive_leaves": 1806,
+        "pruned_tails": 30764,
+        "residual_comparisons": 1291
+      }
+    },
+    {
+      "id": "C/B-3",
+      "machine_stem": "cb_3",
+      "comparison": "cb",
+      "former_id": "C4 / Cert-C/B-3",
+      "statement_labels": [
+        "cc:small"
+      ],
+      "domain": "3<=k<=47; positive prefixes, unique determining size and negative penultimate continuation with analytical complements",
+      "data": "cb/data/cb_3.json",
+      "payload_part": "",
+      "checker": "cb/code/verify_small.py:verify_small",
+      "analytical_joins": "C/B-1 gives the low prefix; size two/M=2 are analytical; strict derivative isolation joins positive prefixes and negative continuations at shared closed endpoints.",
+      "independent_scope": "all stored comparisons and coverage",
+      "expected_counts": {
+        "dimensions": 1035,
+        "full_first": 874,
+        "negative_leaves": 2663,
+        "penultimate_first": 161,
+        "positive_leaves": 35641,
+        "simple_root_intervals": 161
+      }
+    },
+    {
+      "id": "E/B-1",
+      "machine_stem": "eb_1",
+      "comparison": "eb",
+      "former_id": "EB-prefix-v1 intermediate/global",
+      "statement_labels": [
+        "cert:eb-1"
+      ],
+      "domain": "4<=k<256; 3<=t<=k-2; 31626 size pairs, of which 30741 entropy exclusions and 885 interval pairs",
+      "data": "eb/data/eb_shared.json",
+      "payload_part": "global, intermediate, roots",
+      "checker": "eb/code/verify_certificate.py:Verifier.run/verify_groups",
+      "analytical_joins": "Analytical size-two and M=2 exclusions, sparse p<=1/(k+1), entropy lemma, outsider monotonicity and saturation; k>=256 uses ebhybrid:thm:tail.",
+      "independent_scope": "all entropy/cell/root comparisons; constructor-independent checker",
+      "expected_counts": {
+        "intermediate_pairs": 31626,
+        "entropy_pairs": 30741,
+        "interval_pairs": 885
+      }
+    },
+    {
+      "id": "E/B-2",
+      "machine_stem": "eb_2",
+      "comparison": "eb",
+      "former_id": "EB-prefix-v1 penultimate",
+      "statement_labels": [
+        "cert:eb-2"
+      ],
+      "domain": "56<=k<256; 3<=M<=k; 30700 penultimate/root comparisons",
+      "data": "eb/data/eb_shared.json",
+      "payload_part": "penultimate, roots",
+      "checker": "eb/code/verify_certificate.py:Verifier.run",
+      "analytical_joins": "M=2 analytical; M>=k saturation. Root-box cells include the moving endpoint. k>=256 is analytical.",
+      "independent_scope": "all root-box comparisons; analytical M=2 and saturation",
+      "expected_counts": {
+        "root_comparisons": 30700
+      }
+    },
+    {
+      "id": "E/B-3",
+      "machine_stem": "eb_3",
+      "comparison": "eb",
+      "former_id": "EB-prefix-v1 attachment",
+      "statement_labels": [
+        "cert:eb-3"
+      ],
+      "domain": "256 supporting integer pairs in 252 rows; all k=4..255,M=3 plus four exceptions",
+      "data": "eb/data/eb_shared.json",
+      "payload_part": "attachment, roots",
+      "checker": "eb/code/verify_certificate.py:Verifier.run/verify_groups",
+      "analytical_joins": "Sparse positivity, closed prefix cells, outsider saturation at M=k; no penultimate-attachment conclusion is assumed.",
+      "independent_scope": "all closed prefix cells; no second full independent verifier claimed",
+      "expected_counts": {
+        "integer_pairs": 256,
+        "rows": 252
+      }
+    },
+    {
+      "id": "F/E-1",
+      "machine_stem": "fe_1",
+      "comparison": "fe",
+      "former_id": "F1",
+      "statement_labels": [
+        "few:cert:finite",
+        "feedit:finite-exclusion"
+      ],
+      "domain": "248 trees; 32023 candidate pairs; 1194723 leaves; includes shared beta=t",
+      "data": "fe/data/fe_1/k008.json..k255.json",
+      "payload_part": "",
+      "checker": "fe/code/finite_bridge.py + fe/code/independent_bridge.py",
+      "analytical_joins": "Analytical sparse safety and k>=256 cutoff; required prefix ends at p_+^FE, stored cover extends to 1. Includes beta=t. Actual-M multiplicities remain analytical.",
+      "independent_scope": "all primary; all second structure, 4016 second arithmetic by default; optional full second arithmetic",
+      "expected_counts": {
+        "trees": 248,
+        "reduced_pairs": 32023,
+        "leaves": 1194723,
+        "independent_default_arithmetic_leaves": 4016
+      }
+    },
+    {
+      "id": "F/E-2",
+      "machine_stem": "fe_2",
+      "comparison": "fe",
+      "former_id": "F2",
+      "statement_labels": [
+        "feedit:finite-kernel",
+        "few:lem:univkernel"
+      ],
+      "domain": "3<=r<=20; 207 polynomials,3072 coefficients",
+      "data": "fe/data/fe_2.json",
+      "payload_part": "",
+      "checker": "fe/code/kernel.py + fe/code/independent_kernel.py",
+      "analytical_joins": "Finite homogeneous kernel reduction for 3<=r<=20; full-envelope recurrence and slope argument are analytical.",
+      "independent_scope": "complete stored primary and independent arithmetic",
+      "expected_counts": {
+        "polynomials": 207,
+        "coefficients": 3072
+      }
+    },
+    {
+      "id": "F/E-3",
+      "machine_stem": "fe_3",
+      "comparison": "fe",
+      "former_id": "F3",
+      "statement_labels": [
+        "feedit:fourier-kernel",
+        "few:lem:univkernel"
+      ],
+      "domain": "all r>=21 via written reductions + normalized compact cover; 12223 leaves incl121 exterior boxes",
+      "data": "fe/data/fe_3.json",
+      "payload_part": "",
+      "checker": "fe/code/kernel.py + fe/code/independent_kernel.py",
+      "analytical_joins": "All r>=21: small mean, full Fourier normalization and exterior reductions; compact alpha<=1/20 cover does not bound r or k. Written proof indispensable.",
+      "independent_scope": "complete stored primary/independent; unbounded analytical proof indispensable",
+      "expected_counts": {
+        "leaves": 12223,
+        "exterior_boxes": 121
+      }
+    },
+    {
+      "id": "F/E-4",
+      "machine_stem": "fe_4",
+      "comparison": "fe",
+      "former_id": "F4",
+      "statement_labels": [
+        "fewnew:cert:nonsep",
+        "feedit:nonseparation"
+      ],
+      "domain": "107 complementary pairs;124390 records; closed middle density interval",
+      "data": "fe/data/fe_4/exclusion_k<k>_M<r>.json",
+      "payload_part": "",
+      "checker": "fe/code/fe_4/interval_covers.py + fe/code/replay_families.py:exclusion_coverage",
+      "analytical_joins": "Analytical sparse/dense ranges join [1/(k+1),1-1/k]; elementary k<=3, M<=2 cases are separate.",
+      "independent_scope": "all exact comparisons + separate coverage reconstruction",
+      "expected_counts": {
+        "dimension_pairs": 107,
+        "records": 124390
+      }
+    },
+    {
+      "id": "F/E-5",
+      "machine_stem": "fe_5",
+      "comparison": "fe",
+      "former_id": "F5",
+      "statement_labels": [
+        "feG4:cert:terminal-finite",
+        "feG4:sec:terminal-certificates"
+      ],
+      "domain": "32023 finite candidate pairs below256;64046 root signs and32023 bounds per implementation",
+      "data": "fe/data/fe_5.json",
+      "payload_part": "",
+      "checker": "fe/code/fe_5/verify_terminal.py + fe/code/fe_5/audit_terminal.py",
+      "analytical_joins": "Unique comparison-root polynomial; finite k<256 root bounds plus feG4:lem:terminal-tail for k>=256; strict margin 1/10000 below cutoff.",
+      "independent_scope": "complete arithmetic twice;24 regressions; written k>=256 tail",
+      "expected_counts": {
+        "candidate_pairs": 32023,
+        "root_signs_per_implementation": 64046,
+        "strict_bounds_per_implementation": 32023
+      }
+    }
+  ],
+  "shared_eb_counts": {
+    "outsider_blocks": 1689,
+    "prefix_cells": 20128,
+    "root_brackets": 30787
+  },
+  "active_family_count": 11,
+  "regression_not_family": [
+    "cb supplied-support",
+    "cb compact",
+    "cb auxiliary plus points",
+    "cb scalar/arithmetic checks",
+    "fe optional symbolic transcription checks"
+  ],
+  "scope_note": "Every claim includes its written analytical joins. Saturation of probabilities does not merge actual-M labeled alternatives."
+}

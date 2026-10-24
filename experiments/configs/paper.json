@@ -1,0 +1,26 @@
+{
+  "n": 200,
+  "m": 12,
+  "replicates": 3,
+  "sampling_seed": 20261008,
+  "ks": [
+    2,
+    5,
+    8,
+    10
+  ],
+  "lp_backend": "highs",
+  "mip_backend": "gurobi",
+  "time_limit": 60,
+  "retry_time_limit": 120,
+  "workers": 4,
+  "gurobi_threads": 1,
+  "tolerances": [
+    0.01,
+    0.05,
+    0.1
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261013,
+  "hierarchy": true
+}

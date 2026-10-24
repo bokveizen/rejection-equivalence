@@ -1,0 +1,25 @@
+{
+  "certificate_ids": [
+    "E/B-1",
+    "E/B-2",
+    "E/B-3"
+  ],
+  "comparison": "eb",
+  "files": {
+    "README.md": "cd098d50bad650aebcb1075ab6ba1bbcdb59498f68ca8aed2b013824a9cde295",
+    "code/build_certificate.py": "535c8bbe699e9aa398397762682aca57869ae63a9f340b617741f4949f6c1271",
+    "code/predicates.py": "5f204c56df93a7b220579b7cc1cfceab0d1f6430de5cf09cdce59fbc4aa3ef9f",
+    "code/rigorous.py": "77bb754911f3109fddb9962f84c661296e72c711277e15177b02c0261df70fa7",
+    "code/verify_certificate.py": "943f4508e6d956a57d9e89a4c491967b083eb3d5126f08f084dcae033db7453d",
+    "data/eb_shared.json": "f0ad55688de5a4406497c569b078f06340902710886db4ff8c4c2c78062f6f43",
+    "tests/data/counterexample.json": "ef813176ef040b8d7b64784ea4fb8d41cede122987e154da36de2bf9dbc70d4a",
+    "tests/test_certificate_support.py": "5c33ce79eae933216e940d3202bb5e0b20dfa2634c5da0cc788d03d30f5e296d",
+    "tests/test_guards.py": "1e80f7ba053472114ca18141581e79d38327e10e811c1503b8ac99c14465b365",
+    "verify.py": "dbbc2f7bf456f6adc95cb31cc8184fffbc42d220e012621cbbe81c423832de7d"
+  },
+  "schema": "certificate-inputs-v1",
+  "source_commits": {
+    "manuscript": "6fa8dd7c4930d3b895f28dd9845a2585f7c085b5",
+    "repository": "1db5d6f728a5b7bc253c6620aa8b05011f489ac0"
+  }
+}

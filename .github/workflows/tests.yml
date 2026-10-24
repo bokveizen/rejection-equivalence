@@ -1,0 +1,16 @@
+name: Tests
+on: [push, workflow_dispatch]
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q -rs
+      - run: python -B certificates/tests/test_release.py
+      - run: python -B certificates/fe/tests/test_coverage.py
+      - run: python -B certificates/eb/tests/test_guards.py
+      - run: python certificates/verify.py

@@ -1,0 +1,1 @@
+{"kind":"rational-interval-cover-v1","k":4,"M":3,"domain":["1/5","3/4"],"records":[{"t":4,"beta":2,"path":"","reference":1},{"t":4,"beta":3,"path":"","reference":1},{"t":3,"beta":2,"path":"0","reference":1},{"t":3,"beta":2,"path":"10","reference":1},{"t":3,"beta":2,"path":"11","reference":1}],"nodes":5,"seconds":0.0011219978332519531}
