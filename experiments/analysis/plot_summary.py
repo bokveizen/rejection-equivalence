@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plot mean additional rejection shares from the completed real-profile census."""
+"""Plot mean additional rejection ratios from the completed real-profile census."""
 
 import json
 from pathlib import Path
@@ -38,7 +38,7 @@ for j, (notion, label, color) in enumerate(
     ax.bar_label(bars, labels=[f"{v:.1f}" for v in ys], padding=3, fontsize=9)
 ax.set_xticks(x, ks)
 ax.set_xlabel(r"Committee size $k$")
-ax.set_ylabel("Mean additional rejection share\nover JR (%)")
+ax.set_ylabel("Mean additional rejection ratio\nover JR (%)")
 ax.set_ylim(0, 100)
 ax.set_yticks([0, 20, 40, 60, 80, 100])
 ax.yaxis.grid(True, color="#e4e7eb", linewidth=0.7, zorder=0)
@@ -50,10 +50,10 @@ out = base.parent / "figures" / "real_additional_share.pdf"
 fig.savefig(
     out,
     metadata={
-        "Title": "Mean additional rejection shares over JR in real approval profiles",
+        "Title": "Mean additional rejection ratios over JR in real approval profiles",
         "Subject": "Equal-weight means over comparison-specific informative profiles; completed census",
     },
 )
-# Only the shareable vector PDF is produced.
+fig.savefig(out.with_suffix(".png"), dpi=180)
 plt.close(fig)
 print(out)

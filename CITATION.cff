@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying paper if you use these results."
+type: software
+title: "When Do Stronger Representation Axioms Reject More Committees? Code and Proof Certificates"
+version: "1.0.0"
+authors:
+  - family-names: Bu
+    given-names: Fanchen
+  - family-names: Karakoulakis
+    given-names: Anastasios
+  - family-names: Gionis
+    given-names: Aristides
+repository-code: "https://github.com/bokveizen/rejection-equivalence"
+license: MIT

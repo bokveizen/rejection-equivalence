@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build focused Appendix C from the completed census; no new elections or audits."""
+"""Build focused Appendix F from the completed census; no new elections or audits."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -244,10 +244,10 @@ def main():
         r"\bottomrule",
         r"\end{tabular}",
         r"""\caption{\textbf{All baseline-block comparisons.}
-Each directional share conditions on rejections by the first axiom.
+Each directional ratio conditions on rejections by the first axiom.
 $N$ counts informative profiles. Means and population standard deviations
 are percentages; the last columns give the percentage of profiles with
-share at most the indicated tolerance. Both directions are shown for
+ratio at most the indicated tolerance. Both directions are shown for
 PJR+/FPJR, which are logically incomparable.}
 \label{tab:baseline-all-pairs}""",
     ]
@@ -541,7 +541,7 @@ PJR+/FPJR, which are logically incomparable.}
         frameon=False,
         fontsize=8,
     )
-    fig.supxlabel(r"Additional rejection share threshold $\delta$ (%)", fontsize=10)
+    fig.supxlabel(r"Additional rejection ratio threshold $\delta$ (%)", fontsize=10)
     fig.supylabel(r"Informative profiles with $\Delta\leq\delta$ (%)", fontsize=10)
     fig.subplots_adjust(
         top=0.83, bottom=0.11, left=0.09, right=0.98, hspace=0.25, wspace=0.16

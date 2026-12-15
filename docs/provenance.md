@@ -10,7 +10,7 @@ The verifier evaluates ten representation axioms using integer counts, a PJR+ mi
 
 The data workflow downloads pinned PrefLib and Pabulib sources, converts approval profiles, and samples subelections deterministically. Conversion covers 1,061 parent profiles; 523 meet the sampling criteria, producing 1,569 subelections. Every sampled matrix-content hash matches the reference catalog. See [data sources](data-sources.md) for transformations and sampling.
 
-Three compressed reference CSVs contain the paper's census results: 6,276 profile–k cells, 2,226,411 committees, and 22,264,110 axiom decisions. They support pairwise shares, informative subsets, density groups, and parent-cluster bootstrap analyses.
+Three compressed reference CSVs contain the paper's census results: 6,276 profile–k cells, 2,226,411 committees, and 22,264,110 axiom decisions. They support pairwise ratios, informative subsets, density groups, and parent-cluster bootstrap analyses.
 
 `experiments/results/expected/` contains expected manuscript artifacts. Numerical reproduction checks all three principal JSON summaries with relative tolerance 1e-12 and absolute tolerance 1e-14. Input hashes and numerical summaries are checked separately.
 
@@ -30,14 +30,8 @@ The certificate suite checks eleven families: C/B-1–3, E/B-1–3 and F/E-1–5
 
 Certificate checks verify their declared exact proof obligations. Empirical MILP acceptance relies on standard solver infeasibility, as documented in [verification details](verification.md).
 
-## Artifact map
+## Historical verifier snapshot
 
-| Output | Producer |
-|---|---|
-| Main empirical summary / tables | analysis/build_summary.py |
-| Density groups / tables | analysis/build_density_summary.py |
-| Main additional-share figure | analysis/plot_summary.py |
-| Empirical appendix tables, CDFs, bootstrap comparisons | analysis/build_appendix_summary.py |
-| Per-profile–k verification counts and pair shares | run_census.py |
-| Census count comparison | analysis/compare_census.py |
-| Exact proof reports | certificates/verify.py |
+The full-census report records the source hashes used for that run. Ten of the eleven verifier modules match the current checkout. The recorded `api.py` (SHA-256 prefix `39a4d346`) propagated implications only to unanswered axioms. The current module (`791f42e0`) also allows a later implication to resolve a previous `UNKNOWN`. This change predates the release preparation. The historical run reported zero unresolved answers and zero retries. Its report describes that run, while the saved-count workflow validates the analysis independently of the solver. Use a fresh output directory to run the current verifier.
+
+See the [paper map](paper-map.md) for individual tables, figures and certificates.

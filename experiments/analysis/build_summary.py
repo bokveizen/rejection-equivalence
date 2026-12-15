@@ -264,9 +264,9 @@ def main():
 \setlength{\tabcolsep}{4pt}
 """
         + agreement_table.read_text()
-        + r"""\caption{\textbf{Additional rejection shares on informative real profiles.}
+        + r"""\caption{\textbf{Additional rejection ratios on informative real profiles: our theoretical results well predict empirical agreement between axioms.}
 Means and standard deviations (SD) are reported in percent. $N$ is the number of informative profiles.
-The final three columns give the percentage of these profiles with share at most 1\%, 5\%, and 10\%, respectively. Lower shares indicate greater rejection overlap.}
+The final three columns give the percentage of these profiles with ratio at most 1\%, 5\%, and 10\%, respectively. Lower ratios indicate greater rejection overlap.}
 \label{tab:real-agreement}
 \end{table}
 """
@@ -282,7 +282,7 @@ The final three columns give the percentage of these profiles with share at most
     )
     longhead = r"""\begin{longtable}{@{}lrrrrr@{}}
 \caption{\red{Informative-profile counts and percentage with additional
-rejection share at most each tolerance. Each row has 1,569
+rejection ratio at most each tolerance. Each row has 1,569
 profiles in total; $N$ is the number with a positive stronger-axiom
 rejection count. Zero denominators account for the remaining profiles.}}
 \label{tab:real-agreement-details}\\

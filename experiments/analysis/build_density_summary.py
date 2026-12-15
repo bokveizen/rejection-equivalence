@@ -136,10 +136,10 @@ def main():
     tex += [
         r"\bottomrule",
         r"\end{tabular}",
-        r"""\caption{\textbf{Density and additional rejection shares over JR: our theoretical results support empirical correlation between density and additional rejection shares.}
-Spearman correlation measures the association between approval density and additional rejection share.
-AUROC evaluates density as a score for identifying profiles with additional rejection share above 5\%.
-The last three columns report mean additional rejection shares (\%) in low-, middle-, and high-density groups, formed separately for each comparison and committee size by dividing
+        r"""\caption{\textbf{Density and additional rejection ratios over JR: our theoretical results support empirical correlation between density and additional rejection ratios.}
+Spearman correlation measures the association between approval density and additional rejection ratio.
+AUROC evaluates density as a score for identifying profiles with additional rejection ratio above 5\%.
+The last three columns report mean additional rejection ratios (\%) in low-, middle-, and high-density groups, formed separately for each comparison and committee size by dividing
 informative profiles into approximately equal groups, keeping density ties together.
 See \cref{app:empirical-density} for details.}""",
         r"\label{tab:real-density-trends}",

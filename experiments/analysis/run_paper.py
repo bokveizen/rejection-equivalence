@@ -1,4 +1,4 @@
-"""Regenerate all current paper/Appendix C artifacts from saved exact counts."""
+"""Regenerate all current paper/Appendix F artifacts from saved exact counts."""
 
 import argparse, gzip, hashlib, json, math, shutil, subprocess, sys
 from pathlib import Path

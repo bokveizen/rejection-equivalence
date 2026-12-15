@@ -1,62 +1,93 @@
-# Rejection equivalence
+# When Do Stronger Representation Axioms Reject More Committees?
 
-Code and exact proof certificates for **When Do Stronger Representation Axioms Reject More Committees?**
+**Complete Characterization of Rejection Equivalence and Evidence from Real Elections**
 
-The repository separates empirical reproduction (`experiments/`) from exact proof certificates (`certificates/`). It verifies JR, PJR, PJR+, FPJR, EJR, EJR+, FJR, FJR+, core, and core+ using the Hare quota. Candidate IDs are zero-based.
+Fanchen Bu · Anastasios Karakoulakis · Aristides Gionis
 
-## Install and try
+[![Tests](https://github.com/bokveizen/rejection-equivalence/actions/workflows/tests.yml/badge.svg)](https://github.com/bokveizen/rejection-equivalence/actions/workflows/tests.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Python 3.11 or newer is required. Install the package in a dedicated virtual environment. The Python module is named `representation_audits`.
+Two representation axioms can differ in strength yet reject nearly the same committees. This repository contains the exact arithmetic checks behind the paper's theoretical comparisons and the code and saved counts for its analysis of 2,226,411 committees.
+
+[Paper-to-code map](docs/paper-map.md) · [Reproduction guide](docs/reproduction.md) · [Proof certificates](certificates/README.md) · [Citation](#citation)
+
+![Figure 3. Mean additional rejection ratio over JR for core+, FJR+ and core at committee sizes 2, 5, 8 and 10.](docs/assets/figure-3.png)
+
+*Figure 3. How often does a stronger axiom reject a committee that JR accepts, among committees the stronger axiom rejects? Bars average the ratio over informative profiles for each comparison.*
+
+## Choose a workflow
+
+Run commands from the repository root. The first two workflows require no Gurobi license or raw election downloads.
+
+| Goal | Requirements | Command |
+|---|---|---|
+| Rebuild tables and figures from saved counts | Python with project dependencies | `python experiments/reproduce.py --mode figures` |
+| Replay all eleven certificate families | Python standard library only | `python -B certificates/verify.py --output outputs/replay` |
+| Recompute all committee decisions | Project dependencies, Gurobi license and network | `python experiments/reproduce.py --mode full` |
+
+## Quick start
+
+With Python 3.11 on Linux or macOS, run
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[gurobi,test]'
-rejection-equivalence audit experiments/examples/profile.json
-python experiments/reproduce.py --mode smoke
-```
-
-A working Gurobi license is needed for direct verification of the five ordinary hard axioms. Activate your own license with Gurobi's tools; no license or credentials are included. HiGHS is the default LP backend for FJR+ and core+; `--lp-backend gurobi` selects Gurobi instead. Without Gurobi, count/mincut and HiGHS checks remain available, and hierarchy propagation may resolve some other axioms. Unresolved results remain `UNKNOWN`.
-
-```python
-from representation_audits import Election, Options, audit
-profile = Election([[0, 2], [2], [1, 3], []], m=4, committee=[0, 1])
-answers = audit(profile, options=Options(lp_backend="highs", use_hierarchy=True))
-print({axiom: answer["status"] for axiom, answer in answers.items()})
-```
-
-## Reproduce the paper
-
-**Saved-count reproduction** needs no Gurobi license and downloads no raw election data:
-
-```bash
+python -m pip install -e .
 python experiments/reproduce.py --mode figures
 ```
 
-This rebuilds the real-election tables, figures, density analyses, and empirical appendix statistics in `outputs/paper/`. It validates numerical summaries against the reference results, allowing only small floating-point differences. It uses 20,000 parent-cluster bootstrap resamples with seed 20261013. This mode uses the provided census tables.
+Open `outputs/paper/figures/` for the plots and `outputs/paper/empirical_data/` for LaTeX tables. A successful run writes `"status": "PASS"` to `outputs/paper/reproduction-validation.json` after comparing all three numerical summaries with the reference results.
 
-**Full reproduction** downloads pinned source files, verifies their hashes, converts and samples the elections, exhaustively audits committees, then regenerates paper artifacts:
+For the full census, install `python -m pip install -e '.[gurobi]'` and activate your own Gurobi license. Read the [staged instructions](docs/reproduction.md) before starting. Resume a partial census with the census command directly. The full workflow starts with data preparation.
 
-```bash
-python experiments/reproduce.py --mode full
-```
+## Check the proofs
 
-The scope is 523 eligible parent elections, three samples per parent with `n=200, m=12`, and `k=2,5,8,10`: 1,569 sampled profiles and 2,226,411 committees. The regenerated numerical summaries and 20,000-resample bootstrap results also match. See the [full validation report](experiments/results/validation/full-census-validation.json). The full census is a substantial solver run. Start with the staged commands in [the reproduction guide](docs/reproduction.md).
+The [certificate suite](certificates/README.md) verifies the finite arithmetic claims in Appendix G. The paper provides the analytical reductions and infinite-range arguments. Select a single comparison with `--family cb`, `--family eb` or `--family fe`. Use a fresh output directory for each replay. Check `summary.json` there for the overall status and individual reports.
 
-The full census resumes completed profile–k cells when its inputs, verifier source hashes, and settings match. `UNKNOWN` is recorded explicitly and causes an unresolved run to exit with status 3. It is never counted as acceptance or rejection. All inputs and generated outputs are kept under `outputs/`, outside Git.
-
-## Verification and proof certificates
-
-The verifier contains standard count checks, the polynomial PJR+ mincut formulation, assignment LPs, and complete witness MILPs. It reuses resolved answers through logical implications. See [verification details](docs/verification.md) for formulations, solver trust, and timeout behavior.
+## Audit a committee
 
 ```bash
-python -B certificates/verify.py --family all --workers 4 --output /tmp/certificate-replay
+rejection-equivalence audit experiments/examples/profile.json
 ```
 
-This replays C/B, E/B and F/E in scratch copies using Python's standard library. Select one comparison with `--family cb`, `--family eb` or `--family fe`. The paper's certificate appendix states the mathematical comparisons and their analytical reductions; the [certificate documentation](certificates/README.md) describes the data, checkers and reproduction commands.
+The Python module is `representation_audits`. Candidate IDs start at zero.
 
-## Provenance and scope
+```python
+from representation_audits import Election, Options, audit
 
-[Data sources](docs/data-sources.md) describes PrefLib and Pabulib acquisition, transformations, and sampling. [Validation documentation](docs/provenance.md) describes data integrity, solver checks, and paper reproduction. The experiment workflow covers the manuscript's real-subelection analysis.
+profile = Election([[0, 1], [0, 2], [], [3]], m=4, committee=[1, 2])
+answers = audit(profile, options=Options(lp_backend="highs", use_hierarchy=True))
+print({name: result["status"] for name, result in answers.items()})
+```
 
-Original software and documentation are available under the [MIT License](LICENSE). Third-party election data and source metadata retain their upstream terms; see [data licensing and attribution](docs/data-sources.md#licensing-and-attribution).
+The verifier checks JR, PJR, PJR+, FPJR, EJR, EJR+, FJR, FJR+, core and core+ with the Hare quota. `PASS` means acceptance and `FAIL` means rejection. `UNKNOWN` means unresolved and counts as neither. Direct checks of PJR, EJR, FJR, FPJR and core require Gurobi. Logical implications can resolve some of these without it. HiGHS is the default LP backend for FJR+ and core+. See [verification methods](docs/verification.md).
+
+## Repository guide
+
+| Directory | Contents |
+|---|---|
+| [experiments/data](experiments/data) | Pinned sources, conversion and sampling |
+| [experiments/verification](experiments/verification) | Python library and command line |
+| [experiments/analysis](experiments/analysis) | Analysis, tables and plots |
+| [experiments/results](experiments/results) | Reference counts, expected outputs and validation reports |
+| [certificates](certificates) | Exact arithmetic inputs and checkers |
+| [docs](docs) | [Data sources](docs/data-sources.md), [validation](docs/provenance.md) and [release notes](docs/release.md) |
+
+## Data and license
+
+The [MIT license](LICENSE) covers original software and documentation. The repository ships source manifests and derived counts. Raw PrefLib and Pabulib elections are fetched separately. See [upstream terms and attribution](docs/data-sources.md#licensing-and-attribution) before using the data.
+
+## Citation
+
+To cite the software and proof certificates, use [CITATION.cff](CITATION.cff) or the following BibTeX.
+
+```bibtex
+@misc{bu2026rejectionequivalence,
+  author = {Bu, Fanchen and Karakoulakis, Anastasios and Gionis, Aristides},
+  title = {{When Do Stronger Representation Axioms Reject More Committees?} Code and Proof Certificates},
+  year = {2026},
+  note = {Version 1.0.0},
+  url = {https://github.com/bokveizen/rejection-equivalence}
+}
+```
