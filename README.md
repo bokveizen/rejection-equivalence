@@ -8,7 +8,9 @@ Fanchen Bu · Anastasios Karakoulakis · Aristides Gionis
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-Two representation axioms can differ in strength yet reject nearly the same committees. This repository contains the exact arithmetic checks behind the paper's theoretical comparisons and the code and saved counts for its analysis of 2,226,411 committees.
+Two representation axioms can differ in strength yet reject nearly the same committees. Our paper completely characterizes relative rejection-equivalence among ten representation axioms under homogeneous impartial culture and evaluates their behavior on 523 real elections.
+
+This repository provides the exact-arithmetic proof certificates, verification routines, and experimental code and results accompanying the paper.
 
 [Paper-to-code map](docs/paper-map.md) · [Reproduction guide](docs/reproduction.md) · [Proof certificates](certificates/README.md) · [Citation](#citation)
 
@@ -31,6 +33,9 @@ Run commands from the repository root. The first two workflows require no Gurobi
 With Python 3.11 on Linux or macOS, run
 
 ```bash
+git clone https://github.com/bokveizen/rejection-equivalence.git
+cd rejection-equivalence
+
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
@@ -43,9 +48,27 @@ For the full census, install `python -m pip install -e '.[gurobi]'` and activate
 
 ## Check the proofs
 
-The [certificate suite](certificates/README.md) verifies the finite arithmetic claims in Appendix G. The paper provides the analytical reductions and infinite-range arguments. Select a single comparison with `--family cb`, `--family eb` or `--family fe`. Use a fresh output directory for each replay. Check `summary.json` there for the overall status and individual reports.
+The [certificate suite](certificates/README.md) verifies the finite arithmetic claims in Appendix G. The paper provides the analytical reductions and infinite-range arguments.
+
+To verify all eleven certificate families, run
+
+```bash
+python -B certificates/verify.py --output outputs/replay
+```
+
+To verify a single comparison, specify one of the following options.
+
+| Option | Comparison |
+|---|---|
+| `--family cb` | Core vs. baseline |
+| `--family eb` | EJR vs. baseline |
+| `--family fe` | FJR vs. EJR |
+
+Use a fresh output directory for each replay. Check `summary.json` there for the overall status and individual reports.
 
 ## Audit a committee
+
+Consider an election with four candidates, four voters with approval ballots $\{0,1\}, \{0,2\}, \varnothing, \{3\}$, and committee $\{1,2\}$. This committee satisfies all ten representation axioms.
 
 ```bash
 rejection-equivalence audit experiments/examples/profile.json
@@ -71,7 +94,9 @@ The verifier checks JR, PJR, PJR+, FPJR, EJR, EJR+, FJR, FJR+, core and core+ wi
 | [experiments/verification](experiments/verification) | Python library and command line |
 | [experiments/analysis](experiments/analysis) | Analysis, tables and plots |
 | [experiments/results](experiments/results) | Reference counts, expected outputs and validation reports |
+| [experiments/tests](experiments/tests) | Automated tests for experimental and verification code |
 | [certificates](certificates) | Exact arithmetic inputs and checkers |
+| [tools](tools) | Repository integrity checks and reproduction validation |
 | [docs](docs) | [Data sources](docs/data-sources.md), [validation](docs/provenance.md) and [release notes](docs/release.md) |
 
 ## Data and license

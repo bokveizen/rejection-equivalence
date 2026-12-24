@@ -1,0 +1,52 @@
+{
+  "00026_frenchapproval.zip": {
+    "sha256": "69776aceac03d52f3d2e1549ab05068090449bf03408f2df14486e2fb1352fb4",
+    "asset_id": 682048777,
+    "asset_updated_at": "2026-10-27T15:43:07Z"
+  },
+  "00033_poster.zip": {
+    "sha256": "a84861d925efdf3fbbb50ec5009d0b1e0709a4ce11f58c107bc2388e9ee5f971",
+    "asset_id": 682049180,
+    "asset_updated_at": "2026-10-27T15:43:16Z"
+  },
+  "00059_campsongs.zip": {
+    "sha256": "79550f4b87db2b406e01305567851eb194af4b0c450bc42697030397469f6c2e",
+    "asset_id": 682051542,
+    "asset_updated_at": "2026-10-27T15:44:14Z"
+  },
+  "00063_ctu.zip": {
+    "sha256": "5399953e6fe2929cd1da9679469048ba9fa33a7a9245638a1dbc7771feb0524c",
+    "asset_id": 682053123,
+    "asset_updated_at": "2026-10-27T15:44:54Z"
+  },
+  "00069_polis.zip": {
+    "sha256": "b97549548e99cecd545a89f5325c274924169615fc91589ae0e48405003b32e2",
+    "asset_id": 682053416,
+    "asset_updated_at": "2026-10-27T15:45:02Z"
+  },
+  "00071_voter-autrement-in-situ.zip": {
+    "sha256": "2217b0d3d6dd77725f6506a12df83b08b3c6f48f0a3eddf4e0037492661e45cf",
+    "asset_id": 682053524,
+    "asset_updated_at": "2026-10-27T15:45:06Z"
+  },
+  "00073_voter-autrement-online.zip": {
+    "sha256": "47716b8b0d20b6fb2e55d0ec0931c3ccbbd4803d9aa54b5f73e7e2d9d5c4f78a",
+    "asset_id": 682053617,
+    "asset_updated_at": "2026-10-27T15:45:08Z"
+  },
+  "00074_votepluriel.zip": {
+    "sha256": "66dc166e02031487d7c02f73ab2a67315afdcc0f4357d43571591d24671dd073",
+    "asset_id": 682053690,
+    "asset_updated_at": "2026-10-27T15:45:10Z"
+  },
+  "00075_scotus.zip": {
+    "sha256": "f2c0a357edd2acd08b7f9cbd0867e82b0d65de5d2b05a207b6957b7580edca82",
+    "asset_id": 682053753,
+    "asset_updated_at": "2026-10-27T15:45:12Z"
+  },
+  "00076_policy_approvals.zip": {
+    "sha256": "d1aae2fcfd48c3085850b958dfa07cf6f1a4b69ea54408f49626106598c0b425",
+    "asset_id": 682053809,
+    "asset_updated_at": "2026-10-27T15:45:13Z"
+  }
+}

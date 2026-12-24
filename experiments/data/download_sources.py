@@ -1,16 +1,24 @@
 """Fetch the immutable source selection used by the paper and verify bytes."""
 
-import argparse, hashlib, json, shutil, time, urllib.request
+import argparse, hashlib, json, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def fetch(record, dest):
+def fetch(record, dest, repacked=None):
     expected = record["sha256"]
+    def verify(payload):
+        actual = hashlib.sha256(payload).hexdigest()
+        if actual == expected:
+            return
+        if repacked and actual == repacked["sha256"]:
+            record.update(repacked)
+            return
+        raise ValueError("Source checksum mismatch: " + record["url"])
+
     if dest.exists():
-        if hashlib.sha256(dest.read_bytes()).hexdigest() != expected:
-            raise ValueError("Cached source hash mismatch: " + str(dest))
+        verify(dest.read_bytes())
         return
     dest.parent.mkdir(parents=True, exist_ok=True)
     req = urllib.request.Request(
@@ -20,10 +28,7 @@ def fetch(record, dest):
         try:
             with urllib.request.urlopen(req, timeout=90) as stream:
                 payload = stream.read()
-            if hashlib.sha256(payload).hexdigest() != expected:
-                raise ValueError(
-                    "Upstream bytes differ from pinned source: " + record["url"]
-                )
+            verify(payload)
             tmp = dest.with_suffix(dest.suffix + ".tmp")
             tmp.write_bytes(payload)
             tmp.replace(dest)
@@ -42,14 +47,18 @@ def download(kind, output, limit=None):
     )
     index = json.loads((source / "source-index.json").read_text())
     records = index["archives"] if kind == "preflib" else index["files"]
+    alternatives = {}
+    if kind == "preflib":
+        alternatives = json.loads((source / "repacked.json").read_text())
     for record in records[:limit]:
         fetch(
-            record, output / (record["name"] if kind == "preflib" else record["file"])
+            record, output / (record["name"] if kind == "preflib" else record["file"]),
+            alternatives.get(record.get("name")),
         )
     output.mkdir(parents=True, exist_ok=True)
     # Never imply that a limited download is a complete snapshot.
     if limit is None:
-        shutil.copy2(source / "source-index.json", output / "source-index.json")
+        (output / "source-index.json").write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n")
     return len(records[:limit])
 
 

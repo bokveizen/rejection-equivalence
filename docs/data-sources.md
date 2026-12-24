@@ -33,3 +33,7 @@ In particular, the [Polis collection notice](https://github.com/PrefLib/PrefLib-
 As checked on 24 October 2026, no explicit blanket data license is stated on the [Pabulib About page](https://pabulib.org/about), the [data-format page](https://pabulib.org/format), or its [official data snapshot repository](https://github.com/pabulib/pabulib_files). The snapshot repository contains no license file. The data's availability therefore should not be described as an MIT, Creative Commons, or public-domain license grant.
 
 Pabulib data remain subject to any applicable terms from Pabulib and the original providers. Consult the relevant election's metadata and source notices, and contact Pabulib or the provider if the permission needed for a proposed reuse is unclear. Cite [Pabulib](https://pabulib.org/citations) and the original election sources when using their data.
+
+### PrefLib archive versions
+
+The v1.0 release replaced ten ZIP containers on 27 October 2026. All 467 member names and file contents were compared against the original pinned archives. They match exactly. The downloader accepts either original SHA-256 hashes or the reviewed replacements in `experiments/data/sources/preflib-full/repacked.json`. The generated source index records the actual asset identifiers and hashes used for conversion. Any other checksum still fails.
