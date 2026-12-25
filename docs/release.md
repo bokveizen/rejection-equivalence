@@ -1,6 +1,6 @@
 # Version 1.0.0 release notes
 
-This snapshot accompanies *When Do Stronger Representation Axioms Reject More Committees?* It covers ten representation axioms and 45 pairwise comparisons.
+This snapshot accompanies *When Do Stronger Representation Axioms Reject More Committees?* ([arXiv:2612.40360](https://arxiv.org/abs/2612.40360)). It covers ten representation axioms and 45 pairwise comparisons.
 
 - Reproduce Section 8 and Appendix F from the saved census with 20,000 parent-cluster bootstrap resamples.
 - Replay eleven exact-arithmetic certificate families from Appendix G with the Python standard library.

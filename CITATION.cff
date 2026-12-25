@@ -12,3 +12,17 @@ authors:
     given-names: Aristides
 repository-code: "https://github.com/bokveizen/rejection-equivalence"
 license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Bu
+      given-names: Fanchen
+    - family-names: Karakoulakis
+      given-names: Anastasios
+    - family-names: Gionis
+      given-names: Aristides
+  title: "When Do Stronger Representation Axioms Reject More Committees? Complete Characterization of Rejection Equivalence and Evidence from Real Elections"
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2612.40360"
+  url: "https://arxiv.org/abs/2612.40360"

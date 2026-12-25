@@ -4,6 +4,7 @@
 
 Fanchen Bu · Anastasios Karakoulakis · Aristides Gionis
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.40360-b31b1b.svg)](https://arxiv.org/abs/2612.40360)
 [![Tests](https://github.com/bokveizen/rejection-equivalence/actions/workflows/tests.yml/badge.svg)](https://github.com/bokveizen/rejection-equivalence/actions/workflows/tests.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -104,6 +105,20 @@ The verifier checks JR, PJR, PJR+, FPJR, EJR, EJR+, FJR, FJR+, core and core+ wi
 The [MIT license](LICENSE) covers original software and documentation. The repository ships source manifests and derived counts. Raw PrefLib and Pabulib elections are fetched separately. See [upstream terms and attribution](docs/data-sources.md#licensing-and-attribution) before using the data.
 
 ## Citation
+
+To cite the [paper](https://arxiv.org/abs/2612.40360), use the BibTeX entry from arXiv.
+
+```bibtex
+@misc{bu2026strongerrepresentationaxiomsreject,
+      title={When Do Stronger Representation Axioms Reject More Committees? Complete Characterization of Rejection Equivalence and Evidence from Real Elections},
+      author={Fanchen Bu and Anastasios Karakoulakis and Aristides Gionis},
+      year={2026},
+      eprint={2612.40360},
+      archivePrefix={arXiv},
+      primaryClass={cs.GT},
+      url={https://arxiv.org/abs/2612.40360},
+}
+```
 
 To cite the software and proof certificates, use [CITATION.cff](CITATION.cff) or the following BibTeX.
 

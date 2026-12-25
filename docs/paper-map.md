@@ -1,6 +1,6 @@
 # From the paper to the code
 
-The numbering follows *When Do Stronger Representation Axioms Reject More Committees?* Use the result descriptions if numbering changes between versions.
+The numbering follows [version 1 of the paper](https://arxiv.org/abs/2612.40360v1). Use the result descriptions if numbering changes between versions.
 
 ## Section 8 and Appendix F
 
